@@ -1,0 +1,1199 @@
+zona,indice,lat,lon,heading,data_captura,copyright,foto_usuario,pano_id,lado,heading_usado,arquivo
+w3,1,-15.804503,-47.897388,331,2024-05,© Google,False,,A,331,w3_01_A.jpg
+w3,1,-15.804503,-47.897388,331,2024-05,© Google,False,,B,151,w3_01_B.jpg
+w3,2,-15.804913,-47.897679,331,2024-05,© Google,False,,A,331,w3_02_A.jpg
+w3,2,-15.804913,-47.897679,331,2024-05,© Google,False,,B,151,w3_02_B.jpg
+w3,3,-15.805065,-47.898256,331,2024-05,© Google,False,,A,331,w3_03_A.jpg
+w3,3,-15.805065,-47.898256,331,2024-05,© Google,False,,B,151,w3_03_B.jpg
+w3,4,-15.805414,-47.899059,331,2023-06,© Google,False,,A,331,w3_04_A.jpg
+w3,4,-15.805414,-47.899059,331,2023-06,© Google,False,,B,151,w3_04_B.jpg
+w3,5,-15.805668,-47.899196,315,2023-06,© Google,False,,A,315,w3_05_A.jpg
+w3,5,-15.805668,-47.899196,315,2023-06,© Google,False,,B,135,w3_05_B.jpg
+w3,6,-15.806128,-47.89978,315,2024-05,© Google,False,,A,315,w3_06_A.jpg
+w3,6,-15.806128,-47.89978,315,2024-05,© Google,False,,B,135,w3_06_B.jpg
+w3,7,-15.806683,-47.900227,315,2024-05,© Google,False,,A,315,w3_07_A.jpg
+w3,7,-15.806683,-47.900227,315,2024-05,© Google,False,,B,135,w3_07_B.jpg
+w3,8,-15.806929,-47.900429,315,2024-05,© Google,False,,A,315,w3_08_A.jpg
+w3,8,-15.806929,-47.900429,315,2024-05,© Google,False,,B,135,w3_08_B.jpg
+w3,9,-15.807143,-47.900953,315,2024-05,© Google,False,,A,315,w3_09_A.jpg
+w3,9,-15.807143,-47.900953,315,2024-05,© Google,False,,B,135,w3_09_B.jpg
+w3,10,-15.808188,-47.901548,315,2024-05,© 2026 Google,False,hOMNO65puq6O9WVHiN2Wnw,A,315,w3_10_A.jpg
+w3,10,-15.808188,-47.901548,315,2024-05,© 2026 Google,False,hOMNO65puq6O9WVHiN2Wnw,B,135,w3_10_B.jpg
+w3,11,-15.808104,-47.901446,315,2024-05,© Google,False,,A,315,w3_11_A.jpg
+w3,11,-15.808104,-47.901446,315,2024-05,© Google,False,,B,135,w3_11_B.jpg
+w3,12,-15.808373,-47.902181,315,2024-05,© Google,False,,A,315,w3_12_A.jpg
+w3,12,-15.808373,-47.902181,315,2024-05,© Google,False,,B,135,w3_12_B.jpg
+w3,13,-15.809032,-47.902657,315,2024-05,© 2026 Google,False,GHQp8lCYpC1-wb2gf5j-qg,A,315,w3_13_A.jpg
+w3,13,-15.809032,-47.902657,315,2024-05,© 2026 Google,False,GHQp8lCYpC1-wb2gf5j-qg,B,135,w3_13_B.jpg
+w3,14,-15.809228,-47.902909,315,2024-05,© Google,False,,A,315,w3_14_A.jpg
+w3,14,-15.809228,-47.902909,315,2024-05,© Google,False,,B,135,w3_14_B.jpg
+w3,15,-15.809923,-47.903467,315,2024-05,© Google,False,,A,315,w3_15_A.jpg
+w3,15,-15.809923,-47.903467,315,2024-05,© Google,False,,B,135,w3_15_B.jpg
+w3,16,-15.809809,-47.903635,315,2024-05,© Google,False,,A,315,w3_16_A.jpg
+w3,16,-15.809809,-47.903635,315,2024-05,© Google,False,,B,135,w3_16_B.jpg
+w3,17,-15.810422,-47.904,315,2024-05,© Google,False,,A,315,w3_17_A.jpg
+w3,17,-15.810422,-47.904,315,2024-05,© Google,False,,B,135,w3_17_B.jpg
+w3,18,-15.8111,-47.904603,315,2024-06,© Google,False,,A,315,w3_18_A.jpg
+w3,18,-15.8111,-47.904603,315,2024-06,© Google,False,,B,135,w3_18_B.jpg
+w3,19,-15.811186,-47.904881,315,2024-06,© Google,False,,A,315,w3_19_A.jpg
+w3,19,-15.811186,-47.904881,315,2024-06,© Google,False,,B,135,w3_19_B.jpg
+w3,20,-15.811697,-47.90519,323,2024-06,© Google,False,,A,323,w3_20_A.jpg
+w3,20,-15.811697,-47.90519,323,2024-06,© Google,False,,B,143,w3_20_B.jpg
+w3,21,-15.811894,-47.905591,323,2024-06,© Google,False,,A,323,w3_21_A.jpg
+w3,21,-15.811894,-47.905591,323,2024-06,© Google,False,,B,143,w3_21_B.jpg
+w3,22,-15.812406,-47.90657,323,2024-06,© Google,False,,A,323,w3_22_A.jpg
+w3,22,-15.812406,-47.90657,323,2024-06,© Google,False,,B,143,w3_22_B.jpg
+w3,23,-15.812749,-47.906644,324,2024-06,© Google,False,,A,324,w3_23_A.jpg
+w3,23,-15.812749,-47.906644,324,2024-06,© Google,False,,B,144,w3_23_B.jpg
+w3,24,-15.813018,-47.907193,324,2024-06,© Google,False,,A,324,w3_24_A.jpg
+w3,24,-15.813018,-47.907193,324,2024-06,© Google,False,,B,144,w3_24_B.jpg
+w3,25,-15.813137,-47.907467,324,2022-02,© Google,False,,A,324,w3_25_A.jpg
+w3,25,-15.813137,-47.907467,324,2022-02,© Google,False,,B,144,w3_25_B.jpg
+w3,26,-15.813712,-47.908139,324,2024-06,© Google,False,,A,324,w3_26_A.jpg
+w3,26,-15.813712,-47.908139,324,2024-06,© Google,False,,B,144,w3_26_B.jpg
+w3,27,-15.813788,-47.908412,324,2024-06,© Google,False,,A,324,w3_27_A.jpg
+w3,27,-15.813788,-47.908412,324,2024-06,© Google,False,,B,144,w3_27_B.jpg
+w3,28,-15.814223,-47.908976,324,2024-06,© Google,False,,A,324,w3_28_A.jpg
+w3,28,-15.814223,-47.908976,324,2024-06,© Google,False,,B,144,w3_28_B.jpg
+w3,29,-15.814877,-47.909693,324,2024-06,© Google,False,,A,324,w3_29_A.jpg
+w3,29,-15.814877,-47.909693,324,2024-06,© Google,False,,B,144,w3_29_B.jpg
+w3,30,-15.815208,-47.910226,324,2024-06,© Google,False,,A,324,w3_30_A.jpg
+w3,30,-15.815208,-47.910226,324,2024-06,© Google,False,,B,144,w3_30_B.jpg
+w3,31,-15.81565,-47.91049,324,2024-06,© Google,False,,A,324,w3_31_A.jpg
+w3,31,-15.81565,-47.91049,324,2024-06,© Google,False,,B,144,w3_31_B.jpg
+w3,32,-15.815693,-47.910786,324,2024-06,© Google,False,,A,324,w3_32_A.jpg
+w3,32,-15.815693,-47.910786,324,2024-06,© Google,False,,B,144,w3_32_B.jpg
+w3,33,-15.815877,-47.911331,324,2024-06,© Google,False,,A,324,w3_33_A.jpg
+w3,33,-15.815877,-47.911331,324,2024-06,© Google,False,,B,144,w3_33_B.jpg
+w3,34,-15.816118,-47.911657,324,2024-06,© Google,False,,A,324,w3_34_A.jpg
+w3,34,-15.816118,-47.911657,324,2024-06,© Google,False,,B,144,w3_34_B.jpg
+w3,35,-15.816739,-47.91232,324,2024-05,© Google,False,,A,324,w3_35_A.jpg
+w3,35,-15.816739,-47.91232,324,2024-05,© Google,False,,B,144,w3_35_B.jpg
+w3,36,-15.817106,-47.91277,324,2024-05,© Google,False,,A,324,w3_36_A.jpg
+w3,36,-15.817106,-47.91277,324,2024-05,© Google,False,,B,144,w3_36_B.jpg
+w3,37,-15.817275,-47.91318,324,2024-05,© Google,False,,A,324,w3_37_A.jpg
+w3,37,-15.817275,-47.91318,324,2024-05,© Google,False,,B,144,w3_37_B.jpg
+w3,38,-15.817881,-47.913787,324,2024-05,© 2026 Google,False,pPTwgtGcbApVmt4rNGemOA,A,324,w3_38_A.jpg
+w3,38,-15.817881,-47.913787,324,2024-05,© 2026 Google,False,pPTwgtGcbApVmt4rNGemOA,B,144,w3_38_B.jpg
+w3,39,-15.817796,-47.913801,324,2024-05,© Google,False,,A,324,w3_39_A.jpg
+w3,39,-15.817796,-47.913801,324,2024-05,© Google,False,,B,144,w3_39_B.jpg
+w3,40,-15.818535,-47.914873,324,2024-05,© 2026 Google,False,-Bc7j3Zrke2DvFtT9_9vQg,A,324,w3_40_A.jpg
+w3,40,-15.818535,-47.914873,324,2024-05,© 2026 Google,False,-Bc7j3Zrke2DvFtT9_9vQg,B,144,w3_40_B.jpg
+w3,41,-15.818692,-47.915351,324,2024-06,© 2026 Google,False,l5q4BnrY-9jirWuX2royYg,A,324,w3_41_A.jpg
+w3,41,-15.818692,-47.915351,324,2024-06,© 2026 Google,False,l5q4BnrY-9jirWuX2royYg,B,144,w3_41_B.jpg
+w3,42,-15.819153,-47.915763,324,2024-06,© 2026 Google,False,gS_47MKZjAXxdgKa61WEbA,A,324,w3_42_A.jpg
+w3,42,-15.819153,-47.915763,324,2024-06,© 2026 Google,False,gS_47MKZjAXxdgKa61WEbA,B,144,w3_42_B.jpg
+w3,43,-15.819289,-47.915737,324,2024-06,© Google,False,,A,324,w3_43_A.jpg
+w3,43,-15.819289,-47.915737,324,2024-06,© Google,False,,B,144,w3_43_B.jpg
+w3,44,-15.819768,-47.916317,324,2024-05,© Google,False,,A,324,w3_44_A.jpg
+w3,44,-15.819768,-47.916317,324,2024-05,© Google,False,,B,144,w3_44_B.jpg
+w3,45,-15.820057,-47.916889,324,2024-06,© Google,False,,A,324,w3_45_A.jpg
+w3,45,-15.820057,-47.916889,324,2024-06,© Google,False,,B,144,w3_45_B.jpg
+w3,46,-15.820172,-47.917078,324,2024-06,© Google,False,,A,324,w3_46_A.jpg
+w3,46,-15.820172,-47.917078,324,2024-06,© Google,False,,B,144,w3_46_B.jpg
+w3,47,-15.820669,-47.917838,324,2024-06,© Google,False,,A,324,w3_47_A.jpg
+w3,47,-15.820669,-47.917838,324,2024-06,© Google,False,,B,144,w3_47_B.jpg
+w3,48,-15.820952,-47.918247,324,2024-06,© Google,False,,A,324,w3_48_A.jpg
+w3,48,-15.820952,-47.918247,324,2024-06,© Google,False,,B,144,w3_48_B.jpg
+w3,49,-15.821326,-47.918712,324,2023-05,© Google,False,,A,324,w3_49_A.jpg
+w3,49,-15.821326,-47.918712,324,2023-05,© Google,False,,B,144,w3_49_B.jpg
+w3,50,-15.821586,-47.918988,324,2024-06,© Google,False,,A,324,w3_50_A.jpg
+w3,50,-15.821586,-47.918988,324,2024-06,© Google,False,,B,144,w3_50_B.jpg
+w3,51,-15.822095,-47.919504,324,2024-06,© Google,False,,A,324,w3_51_A.jpg
+w3,51,-15.822095,-47.919504,324,2024-06,© Google,False,,B,144,w3_51_B.jpg
+w3,52,-15.822122,-47.920075,324,2024-06,© Google,False,,A,324,w3_52_A.jpg
+w3,52,-15.822122,-47.920075,324,2024-06,© Google,False,,B,144,w3_52_B.jpg
+w3,53,-15.822493,-47.920337,324,2024-06,© Google,False,,A,324,w3_53_A.jpg
+w3,53,-15.822493,-47.920337,324,2024-06,© Google,False,,B,144,w3_53_B.jpg
+w3,54,-15.823025,-47.921089,324,2024-06,© Google,False,,A,324,w3_54_A.jpg
+w3,54,-15.823025,-47.921089,324,2024-06,© Google,False,,B,144,w3_54_B.jpg
+w3,55,-15.823422,-47.92151,324,2024-06,© Google,False,,A,324,w3_55_A.jpg
+w3,55,-15.823422,-47.92151,324,2024-06,© Google,False,,B,144,w3_55_B.jpg
+w3,56,-15.823679,-47.921975,324,2024-05,© Google,False,,A,324,w3_56_A.jpg
+w3,56,-15.823679,-47.921975,324,2024-05,© Google,False,,B,144,w3_56_B.jpg
+w3,57,-15.823965,-47.922545,324,2024-05,© Google,False,,A,324,w3_57_A.jpg
+w3,57,-15.823965,-47.922545,324,2024-05,© Google,False,,B,144,w3_57_B.jpg
+w3,58,-15.824292,-47.922954,324,2024-05,© Google,False,,A,324,w3_58_A.jpg
+w3,58,-15.824292,-47.922954,324,2024-05,© Google,False,,B,144,w3_58_B.jpg
+w3,59,-15.824833,-47.923591,324,2024-05,© Google,False,,A,324,w3_59_A.jpg
+w3,59,-15.824833,-47.923591,324,2024-05,© Google,False,,B,144,w3_59_B.jpg
+w3,60,-15.825187,-47.923946,324,2024-05,© Google,False,,A,324,w3_60_A.jpg
+w3,60,-15.825187,-47.923946,324,2024-05,© Google,False,,B,144,w3_60_B.jpg
+w3,61,-15.825297,-47.924259,324,2024-05,© Google,False,,A,324,w3_61_A.jpg
+w3,61,-15.825297,-47.924259,324,2024-05,© Google,False,,B,144,w3_61_B.jpg
+w3,62,-15.825761,-47.924978,324,2024-05,© Google,False,,A,324,w3_62_A.jpg
+w3,62,-15.825761,-47.924978,324,2024-05,© Google,False,,B,144,w3_62_B.jpg
+w3,63,-15.82582,-47.925022,324,2022-02,© 2026 Google,False,JJPMeEP8GqtBe7ggMcHrXw,A,324,w3_63_A.jpg
+w3,63,-15.82582,-47.925022,324,2022-02,© 2026 Google,False,JJPMeEP8GqtBe7ggMcHrXw,B,144,w3_63_B.jpg
+w3,64,-15.826544,-47.925969,324,2026-06,© Google,False,,A,324,w3_64_A.jpg
+w3,64,-15.826544,-47.925969,324,2026-06,© Google,False,,B,144,w3_64_B.jpg
+w3,65,-15.826823,-47.926326,324,2026-06,© Google,False,,A,324,w3_65_A.jpg
+w3,65,-15.826823,-47.926326,324,2026-06,© Google,False,,B,144,w3_65_B.jpg
+w3,66,-15.827227,-47.926911,324,2026-06,© 2026 Google,False,ow0rMwn29o5GXjdsdRFTbw,A,324,w3_66_A.jpg
+w3,66,-15.827227,-47.926911,324,2026-06,© 2026 Google,False,ow0rMwn29o5GXjdsdRFTbw,B,144,w3_66_B.jpg
+w3,67,-15.827439,-47.927025,324,2014-09,© Google,False,,A,324,w3_67_A.jpg
+w3,67,-15.827439,-47.927025,324,2014-09,© Google,False,,B,144,w3_67_B.jpg
+w3,68,-15.827481,-47.92743,309,2026-06,© Google,False,,A,309,w3_68_A.jpg
+w3,68,-15.827481,-47.92743,309,2026-06,© Google,False,,B,129,w3_68_B.jpg
+w3,69,-15.828221,-47.927881,309,2026-06,© Google,False,,A,309,w3_69_A.jpg
+w3,69,-15.828221,-47.927881,309,2026-06,© Google,False,,B,129,w3_69_B.jpg
+w3,70,-15.828669,-47.928288,309,2026-06,© Google,False,,A,309,w3_70_A.jpg
+w3,70,-15.828669,-47.928288,309,2026-06,© Google,False,,B,129,w3_70_B.jpg
+w3,71,-15.829048,-47.928542,309,2026-06,© Google,False,,A,309,w3_71_A.jpg
+w3,71,-15.829048,-47.928542,309,2026-06,© Google,False,,B,129,w3_71_B.jpg
+w3,72,-15.829543,-47.929056,309,2026-06,© Google,False,,A,309,w3_72_A.jpg
+w3,72,-15.829543,-47.929056,309,2026-06,© Google,False,,B,129,w3_72_B.jpg
+w3,73,-15.830064,-47.92938,309,2026-06,© Google,False,,A,309,w3_73_A.jpg
+w3,73,-15.830064,-47.92938,309,2026-06,© Google,False,,B,129,w3_73_B.jpg
+w3,74,-15.830255,-47.929697,309,2026-06,© Google,False,,A,309,w3_74_A.jpg
+w3,74,-15.830255,-47.929697,309,2026-06,© Google,False,,B,129,w3_74_B.jpg
+w3,75,-15.830911,-47.929942,309,2026-06,© Google,False,,A,309,w3_75_A.jpg
+w3,75,-15.830911,-47.929942,309,2026-06,© Google,False,,B,129,w3_75_B.jpg
+w3,76,-15.776093,-47.888391,78,2024-06,© Google,False,,A,78,w3_76_A.jpg
+w3,76,-15.776093,-47.888391,78,2024-06,© Google,False,,B,258,w3_76_B.jpg
+w3,77,-15.775575,-47.888432,78,2023-06,© Google,False,,A,78,w3_77_A.jpg
+w3,77,-15.775575,-47.888432,78,2023-06,© Google,False,,B,258,w3_77_B.jpg
+w3,78,-15.774972,-47.888404,78,2026-07,© Google,False,,A,78,w3_78_A.jpg
+w3,78,-15.774972,-47.888404,78,2026-07,© Google,False,,B,258,w3_78_B.jpg
+w3,79,-15.774518,-47.888519,78,2024-06,© Google,False,,A,78,w3_79_A.jpg
+w3,79,-15.774518,-47.888519,78,2024-06,© Google,False,,B,258,w3_79_B.jpg
+w3,80,-15.774853,-47.888545,78,2026-08,© 2026 Google,False,tBPxYUmmpoyEkAA5MaBCRQ,A,78,w3_80_A.jpg
+w3,80,-15.774853,-47.888545,78,2026-08,© 2026 Google,False,tBPxYUmmpoyEkAA5MaBCRQ,B,258,w3_80_B.jpg
+w3,81,-15.773333,-47.888705,78,2026-07,© Google,False,,A,78,w3_81_A.jpg
+w3,81,-15.773333,-47.888705,78,2026-07,© Google,False,,B,258,w3_81_B.jpg
+w3,82,-15.773081,-47.888961,78,2024-06,© Google,False,,A,78,w3_82_A.jpg
+w3,82,-15.773081,-47.888961,78,2024-06,© Google,False,,B,258,w3_82_B.jpg
+w3,83,-15.771621,-47.88919,78,2024-06,© 2026 Google,False,LoZQFPIHZIvdIHVwrgoPFA,A,78,w3_83_A.jpg
+w3,83,-15.771621,-47.88919,78,2024-06,© 2026 Google,False,LoZQFPIHZIvdIHVwrgoPFA,B,258,w3_83_B.jpg
+w3,84,-15.771796,-47.889277,78,2024-06,© Google,False,,A,78,w3_84_A.jpg
+w3,84,-15.771796,-47.889277,78,2024-06,© Google,False,,B,258,w3_84_B.jpg
+w3,85,-15.771534,-47.889257,78,2024-06,© Google,False,,A,78,w3_85_A.jpg
+w3,85,-15.771534,-47.889257,78,2024-06,© Google,False,,B,258,w3_85_B.jpg
+w3,86,-15.771109,-47.889209,78,2024-06,© Google,False,,A,78,w3_86_A.jpg
+w3,86,-15.771109,-47.889209,78,2024-06,© Google,False,,B,258,w3_86_B.jpg
+w3,87,-15.770619,-47.889359,78,2024-06,© Google,False,,A,78,w3_87_A.jpg
+w3,87,-15.770619,-47.889359,78,2024-06,© Google,False,,B,258,w3_87_B.jpg
+w3,88,-15.769542,-47.889548,78,2023-06,© Google,False,,A,78,w3_88_A.jpg
+w3,88,-15.769542,-47.889548,78,2023-06,© Google,False,,B,258,w3_88_B.jpg
+w3,89,-15.769465,-47.889705,78,2024-06,© Google,False,,A,78,w3_89_A.jpg
+w3,89,-15.769465,-47.889705,78,2024-06,© Google,False,,B,258,w3_89_B.jpg
+w3,90,-15.768727,-47.889865,78,2026-04,© Google,False,,A,78,w3_90_A.jpg
+w3,90,-15.768727,-47.889865,78,2026-04,© Google,False,,B,258,w3_90_B.jpg
+w3,91,-15.768253,-47.889852,78,2024-06,© Google,False,,A,78,w3_91_A.jpg
+w3,91,-15.768253,-47.889852,78,2024-06,© Google,False,,B,258,w3_91_B.jpg
+w3,92,-15.76822,-47.889886,78,2024-06,© 2026 Google,False,RjbHQ1F4ehRPtCFmkEdC7Q,A,78,w3_92_A.jpg
+w3,92,-15.76822,-47.889886,78,2024-06,© 2026 Google,False,RjbHQ1F4ehRPtCFmkEdC7Q,B,258,w3_92_B.jpg
+w3,93,-15.766816,-47.890127,78,2026-05,© Google,False,,A,78,w3_93_A.jpg
+w3,93,-15.766816,-47.890127,78,2026-05,© Google,False,,B,258,w3_93_B.jpg
+w3,94,-15.766895,-47.890194,78,2026-06,© Google,False,,A,78,w3_94_A.jpg
+w3,94,-15.766895,-47.890194,78,2026-06,© Google,False,,B,258,w3_94_B.jpg
+w3,95,-15.765887,-47.890551,78,2024-06,© Google,False,,A,78,w3_95_A.jpg
+w3,95,-15.765887,-47.890551,78,2024-06,© Google,False,,B,258,w3_95_B.jpg
+w3,96,-15.765285,-47.890605,78,2026-05,© Google,False,,A,78,w3_96_A.jpg
+w3,96,-15.765285,-47.890605,78,2026-05,© Google,False,,B,258,w3_96_B.jpg
+w3,97,-15.764974,-47.890522,78,2024-06,© Google,False,,A,78,w3_97_A.jpg
+w3,97,-15.764974,-47.890522,78,2024-06,© Google,False,,B,258,w3_97_B.jpg
+w3,98,-15.764721,-47.890553,78,2024-06,© Google,False,,A,78,w3_98_A.jpg
+w3,98,-15.764721,-47.890553,78,2024-06,© Google,False,,B,258,w3_98_B.jpg
+w3,99,-15.76415,-47.890853,78,2021-07,© Google,False,,A,78,w3_99_A.jpg
+w3,99,-15.76415,-47.890853,78,2021-07,© Google,False,,B,258,w3_99_B.jpg
+w3,100,-15.763844,-47.890897,78,2024-06,© Google,False,,A,78,w3_100_A.jpg
+w3,100,-15.763844,-47.890897,78,2024-06,© Google,False,,B,258,w3_100_B.jpg
+w3,101,-15.76294,-47.891134,72,2026-06,© Google,False,,A,72,w3_101_A.jpg
+w3,101,-15.76294,-47.891134,72,2026-06,© Google,False,,B,252,w3_101_B.jpg
+w3,102,-15.762551,-47.891125,72,2024-06,© Google,False,,A,72,w3_102_A.jpg
+w3,102,-15.762551,-47.891125,72,2024-06,© Google,False,,B,252,w3_102_B.jpg
+w3,103,-15.762048,-47.891425,72,2024-06,© Google,False,,A,72,w3_103_A.jpg
+w3,103,-15.762048,-47.891425,72,2024-06,© Google,False,,B,252,w3_103_B.jpg
+w3,104,-15.761223,-47.891621,72,2024-06,© Google,False,,A,72,w3_104_A.jpg
+w3,104,-15.761223,-47.891621,72,2024-06,© Google,False,,B,252,w3_104_B.jpg
+w3,105,-15.760998,-47.891867,72,2024-06,© Google,False,,A,72,w3_105_A.jpg
+w3,105,-15.760998,-47.891867,72,2024-06,© Google,False,,B,252,w3_105_B.jpg
+w3,106,-15.760619,-47.891955,72,2024-06,© Google,False,,A,72,w3_106_A.jpg
+w3,106,-15.760619,-47.891955,72,2024-06,© Google,False,,B,252,w3_106_B.jpg
+w3,107,-15.759729,-47.892294,72,2026-06,© Google,False,,A,72,w3_107_A.jpg
+w3,107,-15.759729,-47.892294,72,2026-06,© Google,False,,B,252,w3_107_B.jpg
+w3,108,-15.759116,-47.892506,72,2026-06,© Google,False,,A,72,w3_108_A.jpg
+w3,108,-15.759116,-47.892506,72,2026-06,© Google,False,,B,252,w3_108_B.jpg
+w3,109,-15.758908,-47.892568,72,2026-06,© Google,False,,A,72,w3_109_A.jpg
+w3,109,-15.758908,-47.892568,72,2026-06,© Google,False,,B,252,w3_109_B.jpg
+w3,110,-15.758326,-47.89269,72,2024-06,© Google,False,,A,72,w3_110_A.jpg
+w3,110,-15.758326,-47.89269,72,2024-06,© Google,False,,B,252,w3_110_B.jpg
+w3,111,-15.757804,-47.892899,72,2026-06,© Google,False,,A,72,w3_111_A.jpg
+w3,111,-15.757804,-47.892899,72,2026-06,© Google,False,,B,252,w3_111_B.jpg
+w3,112,-15.757676,-47.892757,72,2024-06,© 2026 Google,False,RKxE6awLg0uDadzlRq23jw,A,72,w3_112_A.jpg
+w3,112,-15.757676,-47.892757,72,2024-06,© 2026 Google,False,RKxE6awLg0uDadzlRq23jw,B,252,w3_112_B.jpg
+w3,113,-15.756632,-47.893103,72,2024-06,© Google,False,,A,72,w3_113_A.jpg
+w3,113,-15.756632,-47.893103,72,2024-06,© Google,False,,B,252,w3_113_B.jpg
+w3,114,-15.756333,-47.893224,72,2024-06,© Google,False,,A,72,w3_114_A.jpg
+w3,114,-15.756333,-47.893224,72,2024-06,© Google,False,,B,252,w3_114_B.jpg
+w3,115,-15.756002,-47.893322,72,2024-06,© 2026 Google,False,keLC-xE7PUPCTXlLJwi14A,A,72,w3_115_A.jpg
+w3,115,-15.756002,-47.893322,72,2024-06,© 2026 Google,False,keLC-xE7PUPCTXlLJwi14A,B,252,w3_115_B.jpg
+w3,116,-15.755138,-47.89359,72,2024-06,© Google,False,,A,72,w3_116_A.jpg
+w3,116,-15.755138,-47.89359,72,2024-06,© Google,False,,B,252,w3_116_B.jpg
+w3,117,-15.754578,-47.893728,72,2024-06,© Google,False,,A,72,w3_117_A.jpg
+w3,117,-15.754578,-47.893728,72,2024-06,© Google,False,,B,252,w3_117_B.jpg
+w3,118,-15.754434,-47.893901,72,2024-06,© Google,False,,A,72,w3_118_A.jpg
+w3,118,-15.754434,-47.893901,72,2024-06,© Google,False,,B,252,w3_118_B.jpg
+w3,119,-15.753633,-47.894075,72,2024-06,© Google,False,,A,72,w3_119_A.jpg
+w3,119,-15.753633,-47.894075,72,2024-06,© Google,False,,B,252,w3_119_B.jpg
+w3,120,-15.753142,-47.894227,72,2024-06,© Google,False,,A,72,w3_120_A.jpg
+w3,120,-15.753142,-47.894227,72,2024-06,© Google,False,,B,252,w3_120_B.jpg
+w3,121,-15.752639,-47.894405,72,2024-06,© Google,False,,A,72,w3_121_A.jpg
+w3,121,-15.752639,-47.894405,72,2024-06,© Google,False,,B,252,w3_121_B.jpg
+w3,122,-15.752238,-47.894732,72,2024-06,© Google,False,,A,72,w3_122_A.jpg
+w3,122,-15.752238,-47.894732,72,2024-06,© Google,False,,B,252,w3_122_B.jpg
+w3,123,-15.751932,-47.894587,72,2024-06,© Google,False,,A,72,w3_123_A.jpg
+w3,123,-15.751932,-47.894587,72,2024-06,© Google,False,,B,252,w3_123_B.jpg
+w3,124,-15.750971,-47.894921,72,2024-06,© Google,False,,A,72,w3_124_A.jpg
+w3,124,-15.750971,-47.894921,72,2024-06,© Google,False,,B,252,w3_124_B.jpg
+w3,125,-15.750663,-47.895148,72,2024-06,© Google,False,,A,72,w3_125_A.jpg
+w3,125,-15.750663,-47.895148,72,2024-06,© Google,False,,B,252,w3_125_B.jpg
+w3,126,-15.750297,-47.895273,72,2024-06,© Google,False,,A,72,w3_126_A.jpg
+w3,126,-15.750297,-47.895273,72,2024-06,© Google,False,,B,252,w3_126_B.jpg
+w3,127,-15.74931,-47.895372,72,2024-06,© Google,False,,A,72,w3_127_A.jpg
+w3,127,-15.74931,-47.895372,72,2024-06,© Google,False,,B,252,w3_127_B.jpg
+w3,128,-15.748985,-47.895573,72,2024-06,© Google,False,,A,72,w3_128_A.jpg
+w3,128,-15.748985,-47.895573,72,2024-06,© Google,False,,B,252,w3_128_B.jpg
+w3,129,-15.748429,-47.895749,72,2024-06,© Google,False,,A,72,w3_129_A.jpg
+w3,129,-15.748429,-47.895749,72,2024-06,© Google,False,,B,252,w3_129_B.jpg
+w3,130,-15.747818,-47.896096,72,2024-06,© Google,False,,A,72,w3_130_A.jpg
+w3,130,-15.747818,-47.896096,72,2024-06,© Google,False,,B,252,w3_130_B.jpg
+w3,131,-15.747377,-47.896089,72,2024-06,© Google,False,,A,72,w3_131_A.jpg
+w3,131,-15.747377,-47.896089,72,2024-06,© Google,False,,B,252,w3_131_B.jpg
+w3,132,-15.746674,-47.896214,72,2024-06,© 2026 Google,False,Is5rcfDLQwqAZNZOoiowwQ,A,72,w3_132_A.jpg
+w3,132,-15.746674,-47.896214,72,2024-06,© 2026 Google,False,Is5rcfDLQwqAZNZOoiowwQ,B,252,w3_132_B.jpg
+w3,133,-15.746567,-47.896405,72,2024-06,© Google,False,,A,72,w3_133_A.jpg
+w3,133,-15.746567,-47.896405,72,2024-06,© Google,False,,B,252,w3_133_B.jpg
+w3,134,-15.745931,-47.896748,72,2026-06,© Google,False,,A,72,w3_134_A.jpg
+w3,134,-15.745931,-47.896748,72,2026-06,© Google,False,,B,252,w3_134_B.jpg
+w3,135,-15.745324,-47.896656,72,2024-06,© Google,False,,A,72,w3_135_A.jpg
+w3,135,-15.745324,-47.896656,72,2024-06,© Google,False,,B,252,w3_135_B.jpg
+w3,136,-15.744928,-47.896738,72,2026-06,© Google,False,,A,72,w3_136_A.jpg
+w3,136,-15.744928,-47.896738,72,2026-06,© Google,False,,B,252,w3_136_B.jpg
+w3,137,-15.744619,-47.897045,72,2023-06,© Google,False,,A,72,w3_137_A.jpg
+w3,137,-15.744619,-47.897045,72,2023-06,© Google,False,,B,252,w3_137_B.jpg
+w3,138,-15.743719,-47.897153,72,2024-06,© Google,False,,A,72,w3_138_A.jpg
+w3,138,-15.743719,-47.897153,72,2024-06,© Google,False,,B,252,w3_138_B.jpg
+w3,139,-15.743565,-47.897261,72,2024-06,© Google,False,,A,72,w3_139_A.jpg
+w3,139,-15.743565,-47.897261,72,2024-06,© Google,False,,B,252,w3_139_B.jpg
+w3,140,-15.743268,-47.897409,72,2024-06,© Google,False,,A,72,w3_140_A.jpg
+w3,140,-15.743268,-47.897409,72,2024-06,© Google,False,,B,252,w3_140_B.jpg
+w3,141,-15.742489,-47.897692,72,2024-06,© Google,False,,A,72,w3_141_A.jpg
+w3,141,-15.742489,-47.897692,72,2024-06,© Google,False,,B,252,w3_141_B.jpg
+w3,142,-15.741763,-47.897781,72,2024-06,© Google,False,,A,72,w3_142_A.jpg
+w3,142,-15.741763,-47.897781,72,2024-06,© Google,False,,B,252,w3_142_B.jpg
+w3,143,-15.741343,-47.89802,72,2024-06,© Google,False,,A,72,w3_143_A.jpg
+w3,143,-15.741343,-47.89802,72,2024-06,© Google,False,,B,252,w3_143_B.jpg
+w3,144,-15.740858,-47.898188,72,2024-06,© Google,False,,A,72,w3_144_A.jpg
+w3,144,-15.740858,-47.898188,72,2024-06,© Google,False,,B,252,w3_144_B.jpg
+w3,145,-15.740573,-47.898281,72,2024-06,© Google,False,,A,72,w3_145_A.jpg
+w3,145,-15.740573,-47.898281,72,2024-06,© Google,False,,B,252,w3_145_B.jpg
+w3,146,-15.739848,-47.89854,72,2024-06,© Google,False,,A,72,w3_146_A.jpg
+w3,146,-15.739848,-47.89854,72,2024-06,© Google,False,,B,252,w3_146_B.jpg
+w3,147,-15.739494,-47.8987,72,2024-06,© Google,False,,A,72,w3_147_A.jpg
+w3,147,-15.739494,-47.8987,72,2024-06,© Google,False,,B,252,w3_147_B.jpg
+w3,148,-15.738595,-47.898845,72,2026-06,© Google,False,,A,72,w3_148_A.jpg
+w3,148,-15.738595,-47.898845,72,2026-06,© Google,False,,B,252,w3_148_B.jpg
+w3,149,-15.738389,-47.898945,72,2026-06,© Google,False,,A,72,w3_149_A.jpg
+w3,149,-15.738389,-47.898945,72,2026-06,© Google,False,,B,252,w3_149_B.jpg
+w3,150,-15.737662,-47.899226,72,2026-05,© Google,False,,A,72,w3_150_A.jpg
+w3,150,-15.737662,-47.899226,72,2026-05,© Google,False,,B,252,w3_150_B.jpg
+interior_superquadra,1,-15.804286,-47.889267,180,2014-04,© Google,False,,A,180,interior_superquadra_01_A.jpg
+interior_superquadra,1,-15.804286,-47.889267,180,2014-04,© Google,False,,B,0,interior_superquadra_01_B.jpg
+interior_superquadra,2,-15.805648,-47.891283,180,2019-01,© Google,False,,A,180,interior_superquadra_02_A.jpg
+interior_superquadra,2,-15.805648,-47.891283,180,2019-01,© Google,False,,B,0,interior_superquadra_02_B.jpg
+interior_superquadra,3,-15.807965,-47.893696,90,2019-01,© Google,False,,A,90,interior_superquadra_03_A.jpg
+interior_superquadra,3,-15.807965,-47.893696,90,2019-01,© Google,False,,B,270,interior_superquadra_03_B.jpg
+interior_superquadra,4,-15.810041,-47.896271,0,2024-05,© Google,False,,A,0,interior_superquadra_04_A.jpg
+interior_superquadra,4,-15.810041,-47.896271,0,2024-05,© Google,False,,B,180,interior_superquadra_04_B.jpg
+interior_superquadra,5,-15.812254,-47.898297,90,2024-05,© Google,False,,A,90,interior_superquadra_05_A.jpg
+interior_superquadra,5,-15.812254,-47.898297,90,2024-05,© Google,False,,B,270,interior_superquadra_05_B.jpg
+interior_superquadra,6,-15.814382,-47.901786,180,2022-03,© Google,False,,A,180,interior_superquadra_06_A.jpg
+interior_superquadra,6,-15.814382,-47.901786,180,2022-03,© Google,False,,B,0,interior_superquadra_06_B.jpg
+interior_superquadra,7,-15.816485,-47.904726,180,2019-01,© Google,False,,A,180,interior_superquadra_07_A.jpg
+interior_superquadra,7,-15.816485,-47.904726,180,2019-01,© Google,False,,B,0,interior_superquadra_07_B.jpg
+interior_superquadra,8,-15.818423,-47.907227,180,2019-01,© 2026 Google,False,ytvShrqSa8bYwdhKyGGWmQ,A,180,interior_superquadra_08_A.jpg
+interior_superquadra,8,-15.818423,-47.907227,180,2019-01,© 2026 Google,False,ytvShrqSa8bYwdhKyGGWmQ,B,0,interior_superquadra_08_B.jpg
+interior_superquadra,9,-15.820261,-47.909743,0,2019-01,© Google,False,,A,0,interior_superquadra_09_A.jpg
+interior_superquadra,9,-15.820261,-47.909743,0,2019-01,© Google,False,,B,180,interior_superquadra_09_B.jpg
+interior_superquadra,10,-15.821883,-47.911577,180,2019-01,© Google,False,,A,180,interior_superquadra_10_A.jpg
+interior_superquadra,10,-15.821883,-47.911577,180,2019-01,© Google,False,,B,0,interior_superquadra_10_B.jpg
+interior_superquadra,11,-15.825118,-47.914969,90,2019-01,© Google,False,,A,90,interior_superquadra_11_A.jpg
+interior_superquadra,11,-15.825118,-47.914969,90,2019-01,© Google,False,,B,270,interior_superquadra_11_B.jpg
+interior_superquadra,12,-15.826757,-47.916244,180,2019-01,© Google,False,,A,180,interior_superquadra_12_A.jpg
+interior_superquadra,12,-15.826757,-47.916244,180,2019-01,© Google,False,,B,0,interior_superquadra_12_B.jpg
+interior_superquadra,13,-15.828136,-47.920299,180,2019-01,© Google,False,,A,180,interior_superquadra_13_A.jpg
+interior_superquadra,13,-15.828136,-47.920299,180,2019-01,© Google,False,,B,0,interior_superquadra_13_B.jpg
+interior_superquadra,14,-15.831023,-47.922714,0,2023-06,© Google,False,,A,0,interior_superquadra_14_A.jpg
+interior_superquadra,14,-15.831023,-47.922714,0,2023-06,© Google,False,,B,180,interior_superquadra_14_B.jpg
+interior_superquadra,15,-15.832215,-47.925891,90,2026-06,© Google,False,,A,90,interior_superquadra_15_A.jpg
+interior_superquadra,15,-15.832215,-47.925891,90,2026-06,© Google,False,,B,270,interior_superquadra_15_B.jpg
+interior_superquadra,16,-15.806526,-47.886345,180,2014-05,© Google,False,,A,180,interior_superquadra_16_A.jpg
+interior_superquadra,16,-15.806526,-47.886345,180,2014-05,© Google,False,,B,0,interior_superquadra_16_B.jpg
+interior_superquadra,17,-15.808219,-47.888223,0,2024-05,© Google,False,,A,0,interior_superquadra_17_A.jpg
+interior_superquadra,17,-15.808219,-47.888223,0,2024-05,© Google,False,,B,180,interior_superquadra_17_B.jpg
+interior_superquadra,18,-15.811998,-47.890311,180,2019-01,© Google,False,,A,180,interior_superquadra_18_A.jpg
+interior_superquadra,18,-15.811998,-47.890311,180,2019-01,© Google,False,,B,0,interior_superquadra_18_B.jpg
+interior_superquadra,19,-15.813088,-47.892999,270,2019-01,© Google,False,,A,270,interior_superquadra_19_A.jpg
+interior_superquadra,19,-15.813088,-47.892999,270,2019-01,© Google,False,,B,90,interior_superquadra_19_B.jpg
+interior_superquadra,20,-15.815076,-47.895783,180,2019-01,© Google,False,,A,180,interior_superquadra_20_A.jpg
+interior_superquadra,20,-15.815076,-47.895783,180,2019-01,© Google,False,,B,0,interior_superquadra_20_B.jpg
+interior_superquadra,21,-15.817496,-47.898178,180,2019-01,© Google,False,,A,180,interior_superquadra_21_A.jpg
+interior_superquadra,21,-15.817496,-47.898178,180,2019-01,© Google,False,,B,0,interior_superquadra_21_B.jpg
+interior_superquadra,22,-15.819948,-47.900468,90,2024-05,© Google,False,,A,90,interior_superquadra_22_A.jpg
+interior_superquadra,22,-15.819948,-47.900468,90,2024-05,© Google,False,,B,270,interior_superquadra_22_B.jpg
+interior_superquadra,23,-15.82225,-47.903774,90,2022-03,© Google,False,,A,90,interior_superquadra_23_A.jpg
+interior_superquadra,23,-15.82225,-47.903774,90,2022-03,© Google,False,,B,270,interior_superquadra_23_B.jpg
+interior_superquadra,24,-15.823984,-47.907082,180,2019-01,© Google,False,,A,180,interior_superquadra_24_A.jpg
+interior_superquadra,24,-15.823984,-47.907082,180,2019-01,© Google,False,,B,0,interior_superquadra_24_B.jpg
+interior_superquadra,25,-15.825385,-47.908656,270,2019-01,© Google,False,,A,270,interior_superquadra_25_A.jpg
+interior_superquadra,25,-15.825385,-47.908656,270,2019-01,© Google,False,,B,90,interior_superquadra_25_B.jpg
+interior_superquadra,26,-15.828148,-47.912122,0,2024-05,© Google,False,,A,0,interior_superquadra_26_A.jpg
+interior_superquadra,26,-15.828148,-47.912122,0,2024-05,© Google,False,,B,180,interior_superquadra_26_B.jpg
+interior_superquadra,27,-15.829951,-47.914802,180,2024-05,© Google,False,,A,180,interior_superquadra_27_A.jpg
+interior_superquadra,27,-15.829951,-47.914802,180,2024-05,© Google,False,,B,0,interior_superquadra_27_B.jpg
+interior_superquadra,28,-15.831602,-47.917875,0,2026-06,© Google,False,,A,0,interior_superquadra_28_A.jpg
+interior_superquadra,28,-15.831602,-47.917875,0,2026-06,© Google,False,,B,180,interior_superquadra_28_B.jpg
+interior_superquadra,29,-15.834272,-47.920554,270,2024-05,© Google,False,,A,270,interior_superquadra_29_A.jpg
+interior_superquadra,29,-15.834272,-47.920554,270,2024-05,© Google,False,,B,90,interior_superquadra_29_B.jpg
+interior_superquadra,30,-15.835991,-47.921885,90,2024-06,© Google,False,,A,90,interior_superquadra_30_A.jpg
+interior_superquadra,30,-15.835991,-47.921885,90,2024-06,© Google,False,,B,270,interior_superquadra_30_B.jpg
+interior_superquadra,31,-15.80174,-47.891558,180,2024-05,© Google,False,,A,180,interior_superquadra_31_A.jpg
+interior_superquadra,31,-15.80174,-47.891558,180,2024-05,© Google,False,,B,0,interior_superquadra_31_B.jpg
+interior_superquadra,32,-15.804679,-47.89432,270,2024-05,© Google,False,,A,270,interior_superquadra_32_A.jpg
+interior_superquadra,32,-15.804679,-47.89432,270,2024-05,© Google,False,,B,90,interior_superquadra_32_B.jpg
+interior_superquadra,33,-15.806487,-47.896463,0,2022-03,© Google,False,,A,0,interior_superquadra_33_A.jpg
+interior_superquadra,33,-15.806487,-47.896463,0,2022-03,© Google,False,,B,180,interior_superquadra_33_B.jpg
+interior_superquadra,34,-15.809216,-47.898259,270,2014-04,© Google,False,,A,270,interior_superquadra_34_A.jpg
+interior_superquadra,34,-15.809216,-47.898259,270,2014-04,© Google,False,,B,90,interior_superquadra_34_B.jpg
+interior_superquadra,35,-15.810177,-47.901162,180,2022-03,© Google,False,,A,180,interior_superquadra_35_A.jpg
+interior_superquadra,35,-15.810177,-47.901162,180,2022-03,© Google,False,,B,0,interior_superquadra_35_B.jpg
+interior_superquadra,36,-15.81336,-47.903373,270,2024-05,© Google,False,,A,270,interior_superquadra_36_A.jpg
+interior_superquadra,36,-15.81336,-47.903373,270,2024-05,© Google,False,,B,90,interior_superquadra_36_B.jpg
+interior_superquadra,37,-15.815066,-47.906106,0,2024-05,© Google,False,,A,0,interior_superquadra_37_A.jpg
+interior_superquadra,37,-15.815066,-47.906106,0,2024-05,© Google,False,,B,180,interior_superquadra_37_B.jpg
+interior_superquadra,38,-15.816517,-47.907422,180,2024-05,© Google,False,,A,180,interior_superquadra_38_A.jpg
+interior_superquadra,38,-15.816517,-47.907422,180,2024-05,© Google,False,,B,0,interior_superquadra_38_B.jpg
+interior_superquadra,39,-15.81913,-47.911283,0,2024-05,© 2026 Google,False,fAYX5o4556LiBVaINw6_PA,A,0,interior_superquadra_39_A.jpg
+interior_superquadra,39,-15.81913,-47.911283,0,2024-05,© 2026 Google,False,fAYX5o4556LiBVaINw6_PA,B,180,interior_superquadra_39_B.jpg
+interior_superquadra,40,-15.820931,-47.91313,180,2024-05,© Google,False,,A,180,interior_superquadra_40_A.jpg
+interior_superquadra,40,-15.820931,-47.91313,180,2024-05,© Google,False,,B,0,interior_superquadra_40_B.jpg
+interior_superquadra,41,-15.822225,-47.916837,270,2024-05,© Google,False,,A,270,interior_superquadra_41_A.jpg
+interior_superquadra,41,-15.822225,-47.916837,270,2024-05,© Google,False,,B,90,interior_superquadra_41_B.jpg
+interior_superquadra,42,-15.823786,-47.919147,0,2019-01,© Google,False,,A,0,interior_superquadra_42_A.jpg
+interior_superquadra,42,-15.823786,-47.919147,0,2019-01,© Google,False,,B,180,interior_superquadra_42_B.jpg
+interior_superquadra,43,-15.826723,-47.922283,180,2024-06,© Google,False,,A,180,interior_superquadra_43_A.jpg
+interior_superquadra,43,-15.826723,-47.922283,180,2024-06,© Google,False,,B,0,interior_superquadra_43_B.jpg
+interior_superquadra,44,-15.82736,-47.924298,180,2024-06,© Google,False,,A,180,interior_superquadra_44_A.jpg
+interior_superquadra,44,-15.82736,-47.924298,180,2024-06,© Google,False,,B,0,interior_superquadra_44_B.jpg
+interior_superquadra,45,-15.829489,-47.927731,270,2026-06,© Google,False,,A,270,interior_superquadra_45_A.jpg
+interior_superquadra,45,-15.829489,-47.927731,270,2026-06,© Google,False,,B,90,interior_superquadra_45_B.jpg
+interior_superquadra,46,-15.781918,-47.88356,90,2026-07,© Google,False,,A,90,interior_superquadra_46_A.jpg
+interior_superquadra,46,-15.781918,-47.88356,90,2026-07,© Google,False,,B,270,interior_superquadra_46_B.jpg
+interior_superquadra,47,-15.778882,-47.883697,0,2026-07,© 2026 Google,False,KsigVyRr2vfDGi751oGnAA,A,0,interior_superquadra_47_A.jpg
+interior_superquadra,47,-15.778882,-47.883697,0,2026-07,© 2026 Google,False,KsigVyRr2vfDGi751oGnAA,B,180,interior_superquadra_47_B.jpg
+interior_superquadra,48,-15.775858,-47.882788,90,2016-09,© Google,False,,A,90,interior_superquadra_48_A.jpg
+interior_superquadra,48,-15.775858,-47.882788,90,2016-09,© Google,False,,B,270,interior_superquadra_48_B.jpg
+interior_superquadra,49,-15.772652,-47.883539,180,2024-06,© Google,False,,A,180,interior_superquadra_49_A.jpg
+interior_superquadra,49,-15.772652,-47.883539,180,2024-06,© Google,False,,B,0,interior_superquadra_49_B.jpg
+interior_superquadra,50,-15.769262,-47.883898,270,2024-06,© Google,False,,A,270,interior_superquadra_50_A.jpg
+interior_superquadra,50,-15.769262,-47.883898,270,2024-06,© Google,False,,B,90,interior_superquadra_50_B.jpg
+interior_superquadra,51,-15.766009,-47.885189,0,2024-06,© Google,False,,A,0,interior_superquadra_51_A.jpg
+interior_superquadra,51,-15.766009,-47.885189,0,2024-06,© Google,False,,B,180,interior_superquadra_51_B.jpg
+interior_superquadra,52,-15.763716,-47.885684,270,2024-06,© Google,False,,A,270,interior_superquadra_52_A.jpg
+interior_superquadra,52,-15.763716,-47.885684,270,2024-06,© Google,False,,B,90,interior_superquadra_52_B.jpg
+interior_superquadra,53,-15.760258,-47.887241,90,2026-06,© Google,False,,A,90,interior_superquadra_53_A.jpg
+interior_superquadra,53,-15.760258,-47.887241,90,2026-06,© Google,False,,B,270,interior_superquadra_53_B.jpg
+interior_superquadra,54,-15.756755,-47.887687,90,2024-06,© Google,False,,A,90,interior_superquadra_54_A.jpg
+interior_superquadra,54,-15.756755,-47.887687,90,2024-06,© Google,False,,B,270,interior_superquadra_54_B.jpg
+interior_superquadra,55,-15.754256,-47.888379,270,2024-06,© Google,False,,A,270,interior_superquadra_55_A.jpg
+interior_superquadra,55,-15.754256,-47.888379,270,2024-06,© Google,False,,B,90,interior_superquadra_55_B.jpg
+interior_superquadra,56,-15.751534,-47.889506,0,2026-06,© Google,False,,A,0,interior_superquadra_56_A.jpg
+interior_superquadra,56,-15.751534,-47.889506,0,2026-06,© Google,False,,B,180,interior_superquadra_56_B.jpg
+interior_superquadra,57,-15.748617,-47.891112,90,2024-06,© Google,False,,A,90,interior_superquadra_57_A.jpg
+interior_superquadra,57,-15.748617,-47.891112,90,2024-06,© Google,False,,B,270,interior_superquadra_57_B.jpg
+interior_superquadra,58,-15.745012,-47.892276,270,2026-06,© Google,False,,A,270,interior_superquadra_58_A.jpg
+interior_superquadra,58,-15.745012,-47.892276,270,2026-06,© Google,False,,B,90,interior_superquadra_58_B.jpg
+interior_superquadra,59,-15.741157,-47.89239,0,2026-06,© Google,False,,A,0,interior_superquadra_59_A.jpg
+interior_superquadra,59,-15.741157,-47.89239,0,2026-06,© Google,False,,B,180,interior_superquadra_59_B.jpg
+interior_superquadra,60,-15.737689,-47.89387,270,2024-06,© Google,False,,A,270,interior_superquadra_60_A.jpg
+interior_superquadra,60,-15.737689,-47.89387,270,2024-06,© Google,False,,B,90,interior_superquadra_60_B.jpg
+interior_superquadra,61,-15.782217,-47.878904,180,2026-07,© Google,False,,A,180,interior_superquadra_61_A.jpg
+interior_superquadra,61,-15.782217,-47.878904,180,2026-07,© Google,False,,B,0,interior_superquadra_61_B.jpg
+interior_superquadra,62,-15.778404,-47.878376,180,2024-06,© Google,False,,A,180,interior_superquadra_62_A.jpg
+interior_superquadra,62,-15.778404,-47.878376,180,2024-06,© Google,False,,B,0,interior_superquadra_62_B.jpg
+interior_superquadra,63,-15.774931,-47.879362,90,2020-03,© Google,False,,A,90,interior_superquadra_63_A.jpg
+interior_superquadra,63,-15.774931,-47.879362,90,2020-03,© Google,False,,B,270,interior_superquadra_63_B.jpg
+interior_superquadra,64,-15.770863,-47.879314,270,2024-06,© Google,False,,A,270,interior_superquadra_64_A.jpg
+interior_superquadra,64,-15.770863,-47.879314,270,2024-06,© Google,False,,B,90,interior_superquadra_64_B.jpg
+interior_superquadra,65,-15.769422,-47.880238,180,2019-01,© Google,False,,A,180,interior_superquadra_65_A.jpg
+interior_superquadra,65,-15.769422,-47.880238,180,2019-01,© Google,False,,B,0,interior_superquadra_65_B.jpg
+interior_superquadra,66,-15.765931,-47.881042,180,2024-06,© Google,False,,A,180,interior_superquadra_66_A.jpg
+interior_superquadra,66,-15.765931,-47.881042,180,2024-06,© Google,False,,B,0,interior_superquadra_66_B.jpg
+interior_superquadra,67,-15.758695,-47.883477,180,2019-01,© Google,False,,A,180,interior_superquadra_67_A.jpg
+interior_superquadra,67,-15.758695,-47.883477,180,2019-01,© Google,False,,B,0,interior_superquadra_67_B.jpg
+interior_superquadra,68,-15.755219,-47.883717,90,2026-06,© Google,False,,A,90,interior_superquadra_68_A.jpg
+interior_superquadra,68,-15.755219,-47.883717,90,2026-06,© Google,False,,B,270,interior_superquadra_68_B.jpg
+interior_superquadra,69,-15.75281,-47.885583,270,2024-06,© Google,False,,A,270,interior_superquadra_69_A.jpg
+interior_superquadra,69,-15.75281,-47.885583,270,2024-06,© Google,False,,B,90,interior_superquadra_69_B.jpg
+interior_superquadra,70,-15.75034,-47.885727,90,2019-02,© Google,False,,A,90,interior_superquadra_70_A.jpg
+interior_superquadra,70,-15.75034,-47.885727,90,2019-02,© Google,False,,B,270,interior_superquadra_70_B.jpg
+interior_superquadra,71,-15.747062,-47.885995,270,2019-02,© Google,False,,A,270,interior_superquadra_71_A.jpg
+interior_superquadra,71,-15.747062,-47.885995,270,2019-02,© Google,False,,B,90,interior_superquadra_71_B.jpg
+interior_superquadra,72,-15.743722,-47.888277,180,2026-06,© Google,False,,A,180,interior_superquadra_72_A.jpg
+interior_superquadra,72,-15.743722,-47.888277,180,2026-06,© Google,False,,B,0,interior_superquadra_72_B.jpg
+interior_superquadra,73,-15.740236,-47.889249,0,2026-06,© Google,False,,A,0,interior_superquadra_73_A.jpg
+interior_superquadra,73,-15.740236,-47.889249,0,2026-06,© Google,False,,B,180,interior_superquadra_73_B.jpg
+interior_superquadra,74,-15.736819,-47.890151,90,2026-06,© Google,False,,A,90,interior_superquadra_74_A.jpg
+interior_superquadra,74,-15.736819,-47.890151,90,2026-06,© Google,False,,B,270,interior_superquadra_74_B.jpg
+interior_superquadra,75,-15.781451,-47.886278,270,2026-07,© Google,False,,A,270,interior_superquadra_75_A.jpg
+interior_superquadra,75,-15.781451,-47.886278,270,2026-07,© Google,False,,B,90,interior_superquadra_75_B.jpg
+interior_superquadra,76,-15.778615,-47.886501,0,2026-07,© Google,False,,A,0,interior_superquadra_76_A.jpg
+interior_superquadra,76,-15.778615,-47.886501,0,2026-07,© Google,False,,B,180,interior_superquadra_76_B.jpg
+interior_superquadra,77,-15.775393,-47.886232,270,2019-02,© Google,False,,A,270,interior_superquadra_77_A.jpg
+interior_superquadra,77,-15.775393,-47.886232,270,2019-02,© Google,False,,B,90,interior_superquadra_77_B.jpg
+interior_superquadra,78,-15.772369,-47.886404,270,2016-09,© Google,False,,A,270,interior_superquadra_78_A.jpg
+interior_superquadra,78,-15.772369,-47.886404,270,2016-09,© Google,False,,B,90,interior_superquadra_78_B.jpg
+interior_superquadra,79,-15.770319,-47.886516,180,2024-06,© Google,False,,A,180,interior_superquadra_79_A.jpg
+interior_superquadra,79,-15.770319,-47.886516,180,2024-06,© Google,False,,B,0,interior_superquadra_79_B.jpg
+interior_superquadra,80,-15.767781,-47.887859,180,2024-06,© Google,False,,A,180,interior_superquadra_80_A.jpg
+interior_superquadra,80,-15.767781,-47.887859,180,2024-06,© Google,False,,B,0,interior_superquadra_80_B.jpg
+interior_superquadra,81,-15.763814,-47.88931,180,2024-06,© Google,False,,A,180,interior_superquadra_81_A.jpg
+interior_superquadra,81,-15.763814,-47.88931,180,2024-06,© Google,False,,B,0,interior_superquadra_81_B.jpg
+interior_superquadra,82,-15.760712,-47.88951,90,2026-06,© Google,False,,A,90,interior_superquadra_82_A.jpg
+interior_superquadra,82,-15.760712,-47.88951,90,2026-06,© Google,False,,B,270,interior_superquadra_82_B.jpg
+interior_superquadra,83,-15.75832,-47.890148,270,2026-06,© Google,False,,A,270,interior_superquadra_83_A.jpg
+interior_superquadra,83,-15.75832,-47.890148,270,2026-06,© Google,False,,B,90,interior_superquadra_83_B.jpg
+interior_superquadra,84,-15.754407,-47.891316,0,2026-06,© Google,False,,A,0,interior_superquadra_84_A.jpg
+interior_superquadra,84,-15.754407,-47.891316,0,2026-06,© Google,False,,B,180,interior_superquadra_84_B.jpg
+interior_superquadra,85,-15.752183,-47.893076,90,2019-02,© Google,False,,A,90,interior_superquadra_85_A.jpg
+interior_superquadra,85,-15.752183,-47.893076,90,2019-02,© Google,False,,B,270,interior_superquadra_85_B.jpg
+interior_superquadra,86,-15.748761,-47.892644,0,2024-06,© Google,False,,A,0,interior_superquadra_86_A.jpg
+interior_superquadra,86,-15.748761,-47.892644,0,2024-06,© Google,False,,B,180,interior_superquadra_86_B.jpg
+interior_superquadra,87,-15.745979,-47.894907,180,2022-05,© Google,False,,A,180,interior_superquadra_87_A.jpg
+interior_superquadra,87,-15.745979,-47.894907,180,2022-05,© Google,False,,B,0,interior_superquadra_87_B.jpg
+interior_superquadra,88,-15.741901,-47.895745,0,2026-06,© Google,False,,A,0,interior_superquadra_88_A.jpg
+interior_superquadra,88,-15.741901,-47.895745,0,2026-06,© Google,False,,B,180,interior_superquadra_88_B.jpg
+interior_superquadra,89,-15.739784,-47.896663,90,2024-06,© Google,False,,A,90,interior_superquadra_89_A.jpg
+interior_superquadra,89,-15.739784,-47.896663,90,2024-06,© Google,False,,B,270,interior_superquadra_89_B.jpg
+interior_superquadra,90,-15.804327,-47.890169,180,2019-01,© Google,False,,A,180,interior_superquadra_90_A.jpg
+interior_superquadra,90,-15.804327,-47.890169,180,2019-01,© Google,False,,B,0,interior_superquadra_90_B.jpg
+interior_superquadra,91,-15.806461,-47.89132,180,2019-06,© Google,False,,A,180,interior_superquadra_91_A.jpg
+interior_superquadra,91,-15.806461,-47.89132,180,2019-06,© Google,False,,B,0,interior_superquadra_91_B.jpg
+interior_superquadra,92,-15.809041,-47.894249,0,2019-06,© 2026 Google,False,puG8JCIdI-1tguWGuUtpoQ,A,0,interior_superquadra_92_A.jpg
+interior_superquadra,92,-15.809041,-47.894249,0,2019-06,© 2026 Google,False,puG8JCIdI-1tguWGuUtpoQ,B,180,interior_superquadra_92_B.jpg
+interior_superquadra,93,-15.810723,-47.896732,90,2024-05,© Google,False,,A,90,interior_superquadra_93_A.jpg
+interior_superquadra,93,-15.810723,-47.896732,90,2024-05,© Google,False,,B,270,interior_superquadra_93_B.jpg
+interior_superquadra,94,-15.813065,-47.898836,180,2024-05,© Google,False,,A,180,interior_superquadra_94_A.jpg
+interior_superquadra,94,-15.813065,-47.898836,180,2024-05,© Google,False,,B,0,interior_superquadra_94_B.jpg
+interior_superquadra,95,-15.814982,-47.900949,270,2024-05,© Google,False,,A,270,interior_superquadra_95_A.jpg
+interior_superquadra,95,-15.814982,-47.900949,270,2024-05,© Google,False,,B,90,interior_superquadra_95_B.jpg
+interior_superquadra,96,-15.816252,-47.903581,90,2024-05,© Google,False,,A,90,interior_superquadra_96_A.jpg
+interior_superquadra,96,-15.816252,-47.903581,90,2024-05,© Google,False,,B,270,interior_superquadra_96_B.jpg
+interior_superquadra,97,-15.81812,-47.905822,90,2024-05,© Google,False,,A,90,interior_superquadra_97_A.jpg
+interior_superquadra,97,-15.81812,-47.905822,90,2024-05,© Google,False,,B,270,interior_superquadra_97_B.jpg
+interior_superquadra,98,-15.820573,-47.909709,180,2024-05,© Google,False,,A,180,interior_superquadra_98_A.jpg
+interior_superquadra,98,-15.820573,-47.909709,180,2024-05,© Google,False,,B,0,interior_superquadra_98_B.jpg
+interior_superquadra,99,-15.821846,-47.911699,90,2019-01,© Google,False,,A,90,interior_superquadra_99_A.jpg
+interior_superquadra,99,-15.821846,-47.911699,90,2019-01,© Google,False,,B,270,interior_superquadra_99_B.jpg
+interior_superquadra,100,-15.824234,-47.914703,270,2022-02,© Google,False,,A,270,interior_superquadra_100_A.jpg
+interior_superquadra,100,-15.824234,-47.914703,270,2022-02,© Google,False,,B,90,interior_superquadra_100_B.jpg
+interior_superquadra,101,-15.826017,-47.917024,270,2019-01,© Google,False,,A,270,interior_superquadra_101_A.jpg
+interior_superquadra,101,-15.826017,-47.917024,270,2019-01,© Google,False,,B,90,interior_superquadra_101_B.jpg
+interior_superquadra,102,-15.828758,-47.920608,270,2022-03,© Google,False,,A,270,interior_superquadra_102_A.jpg
+interior_superquadra,102,-15.828758,-47.920608,270,2022-03,© Google,False,,B,90,interior_superquadra_102_B.jpg
+interior_superquadra,103,-15.830147,-47.922706,0,2023-06,© Google,False,,A,0,interior_superquadra_103_A.jpg
+interior_superquadra,103,-15.830147,-47.922706,0,2023-06,© Google,False,,B,180,interior_superquadra_103_B.jpg
+interior_superquadra,104,-15.831897,-47.92549,270,2026-06,© 2026 Google,False,LCBCpy0K82z3uBWtCIr-Gg,A,270,interior_superquadra_104_A.jpg
+interior_superquadra,104,-15.831897,-47.92549,270,2026-06,© 2026 Google,False,LCBCpy0K82z3uBWtCIr-Gg,B,90,interior_superquadra_104_B.jpg
+interior_superquadra,105,-15.805875,-47.887272,180,2024-05,© Google,False,,A,180,interior_superquadra_105_A.jpg
+interior_superquadra,105,-15.805875,-47.887272,180,2024-05,© Google,False,,B,0,interior_superquadra_105_B.jpg
+interior_superquadra,106,-15.808446,-47.888259,0,2024-05,© Google,False,,A,0,interior_superquadra_106_A.jpg
+interior_superquadra,106,-15.808446,-47.888259,0,2024-05,© Google,False,,B,180,interior_superquadra_106_B.jpg
+interior_superquadra,107,-15.810633,-47.891719,270,2019-01,© Google,False,,A,270,interior_superquadra_107_A.jpg
+interior_superquadra,107,-15.810633,-47.891719,270,2019-01,© Google,False,,B,90,interior_superquadra_107_B.jpg
+interior_superquadra,108,-15.814079,-47.893572,90,2019-01,© Google,False,,A,90,interior_superquadra_108_A.jpg
+interior_superquadra,108,-15.814079,-47.893572,90,2019-01,© Google,False,,B,270,interior_superquadra_108_B.jpg
+interior_superquadra,109,-15.815521,-47.895582,180,2019-01,© 2026 Google,False,qTv8b-yLZ7eepbi2W_BTQg,A,180,interior_superquadra_109_A.jpg
+interior_superquadra,109,-15.815521,-47.895582,180,2019-01,© 2026 Google,False,qTv8b-yLZ7eepbi2W_BTQg,B,0,interior_superquadra_109_B.jpg
+interior_superquadra,110,-15.818656,-47.897731,90,2024-05,© Google,False,,A,90,interior_superquadra_110_A.jpg
+interior_superquadra,110,-15.818656,-47.897731,90,2024-05,© Google,False,,B,270,interior_superquadra_110_B.jpg
+interior_superquadra,111,-15.819628,-47.901014,90,2024-05,© Google,False,,A,90,interior_superquadra_111_A.jpg
+interior_superquadra,111,-15.819628,-47.901014,90,2024-05,© Google,False,,B,270,interior_superquadra_111_B.jpg
+interior_superquadra,112,-15.821364,-47.90392,90,2022-02,© Google,False,,A,90,interior_superquadra_112_A.jpg
+interior_superquadra,112,-15.821364,-47.90392,90,2022-02,© Google,False,,B,270,interior_superquadra_112_B.jpg
+interior_superquadra,113,-15.823363,-47.906956,0,2019-01,© Google,False,,A,0,interior_superquadra_113_A.jpg
+interior_superquadra,113,-15.823363,-47.906956,0,2019-01,© Google,False,,B,180,interior_superquadra_113_B.jpg
+interior_superquadra,114,-15.825482,-47.909162,270,2019-01,© Google,False,,A,270,interior_superquadra_114_A.jpg
+interior_superquadra,114,-15.825482,-47.909162,270,2019-01,© Google,False,,B,90,interior_superquadra_114_B.jpg
+interior_superquadra,115,-15.82704,-47.912319,180,2024-05,© Google,False,,A,180,interior_superquadra_115_A.jpg
+interior_superquadra,115,-15.82704,-47.912319,180,2024-05,© Google,False,,B,0,interior_superquadra_115_B.jpg
+interior_superquadra,116,-15.830214,-47.915246,0,2024-05,© Google,False,,A,0,interior_superquadra_116_A.jpg
+interior_superquadra,116,-15.830214,-47.915246,0,2024-05,© Google,False,,B,180,interior_superquadra_116_B.jpg
+interior_superquadra,117,-15.832269,-47.917044,0,2026-06,© Google,False,,A,0,interior_superquadra_117_A.jpg
+interior_superquadra,117,-15.832269,-47.917044,0,2026-06,© Google,False,,B,180,interior_superquadra_117_B.jpg
+interior_superquadra,118,-15.834022,-47.920094,0,2024-05,© Google,False,,A,0,interior_superquadra_118_A.jpg
+interior_superquadra,118,-15.834022,-47.920094,0,2024-05,© Google,False,,B,180,interior_superquadra_118_B.jpg
+interior_superquadra,119,-15.835996,-47.923198,270,2024-06,© Google,False,,A,270,interior_superquadra_119_A.jpg
+interior_superquadra,119,-15.835996,-47.923198,270,2024-06,© Google,False,,B,90,interior_superquadra_119_B.jpg
+interior_superquadra,120,-15.801686,-47.892086,0,2026-08,© 2026 Google,False,0lV6_bKxDtElsYVWTniCaQ,A,0,interior_superquadra_120_A.jpg
+interior_superquadra,120,-15.801686,-47.892086,0,2026-08,© 2026 Google,False,0lV6_bKxDtElsYVWTniCaQ,B,180,interior_superquadra_120_B.jpg
+interior_superquadra,121,-15.803678,-47.893405,180,2024-05,© Google,False,,A,180,interior_superquadra_121_A.jpg
+interior_superquadra,121,-15.803678,-47.893405,180,2024-05,© Google,False,,B,0,interior_superquadra_121_B.jpg
+interior_superquadra,122,-15.806361,-47.895721,180,2022-03,© Google,False,,A,180,interior_superquadra_122_A.jpg
+interior_superquadra,122,-15.806361,-47.895721,180,2022-03,© Google,False,,B,0,interior_superquadra_122_B.jpg
+interior_superquadra,123,-15.808981,-47.897486,90,2022-03,© Google,False,,A,90,interior_superquadra_123_A.jpg
+interior_superquadra,123,-15.808981,-47.897486,90,2022-03,© Google,False,,B,270,interior_superquadra_123_B.jpg
+interior_superquadra,124,-15.811062,-47.901066,90,2019-01,© Google,False,,A,90,interior_superquadra_124_A.jpg
+interior_superquadra,124,-15.811062,-47.901066,90,2019-01,© Google,False,,B,270,interior_superquadra_124_B.jpg
+interior_superquadra,125,-15.812436,-47.903139,270,2024-05,© Google,False,,A,270,interior_superquadra_125_A.jpg
+interior_superquadra,125,-15.812436,-47.903139,270,2024-05,© Google,False,,B,90,interior_superquadra_125_B.jpg
+interior_superquadra,126,-15.815448,-47.905568,270,2024-05,© Google,False,,A,270,interior_superquadra_126_A.jpg
+interior_superquadra,126,-15.815448,-47.905568,270,2024-05,© Google,False,,B,90,interior_superquadra_126_B.jpg
+interior_superquadra,127,-15.815949,-47.908324,270,2019-01,© Google,False,,A,270,interior_superquadra_127_A.jpg
+interior_superquadra,127,-15.815949,-47.908324,270,2019-01,© Google,False,,B,90,interior_superquadra_127_B.jpg
+interior_superquadra,128,-15.818499,-47.911466,180,2016-08,© 2026 Google,False,8enyVaY0UpHQ1b5Fl4wHbg,A,180,interior_superquadra_128_A.jpg
+interior_superquadra,128,-15.818499,-47.911466,180,2016-08,© 2026 Google,False,8enyVaY0UpHQ1b5Fl4wHbg,B,0,interior_superquadra_128_B.jpg
+interior_superquadra,129,-15.819806,-47.913271,90,2019-01,© Google,False,,A,90,interior_superquadra_129_A.jpg
+interior_superquadra,129,-15.819806,-47.913271,90,2019-01,© Google,False,,B,270,interior_superquadra_129_B.jpg
+interior_superquadra,130,-15.822629,-47.915823,270,2019-01,© Google,False,,A,270,interior_superquadra_130_A.jpg
+interior_superquadra,130,-15.822629,-47.915823,270,2019-01,© Google,False,,B,90,interior_superquadra_130_B.jpg
+interior_superquadra,131,-15.824883,-47.919126,180,2024-05,© 2026 Google,False,6C84wHwYL0U_Th9mNkJK7A,A,180,interior_superquadra_131_A.jpg
+interior_superquadra,131,-15.824883,-47.919126,180,2024-05,© 2026 Google,False,6C84wHwYL0U_Th9mNkJK7A,B,0,interior_superquadra_131_B.jpg
+interior_superquadra,132,-15.826037,-47.922223,90,2016-11,© Google,False,,A,90,interior_superquadra_132_A.jpg
+interior_superquadra,132,-15.826037,-47.922223,90,2016-11,© Google,False,,B,270,interior_superquadra_132_B.jpg
+interior_superquadra,133,-15.828224,-47.924313,0,2024-06,© Google,False,,A,0,interior_superquadra_133_A.jpg
+interior_superquadra,133,-15.828224,-47.924313,0,2024-06,© Google,False,,B,180,interior_superquadra_133_B.jpg
+interior_superquadra,134,-15.829221,-47.926694,0,2019-01,© Google,False,,A,0,interior_superquadra_134_A.jpg
+interior_superquadra,134,-15.829221,-47.926694,0,2019-01,© Google,False,,B,180,interior_superquadra_134_B.jpg
+interior_superquadra,135,-15.781861,-47.882305,0,2026-07,© Google,False,,A,0,interior_superquadra_135_A.jpg
+interior_superquadra,135,-15.781861,-47.882305,0,2026-07,© Google,False,,B,180,interior_superquadra_135_B.jpg
+interior_superquadra,136,-15.779397,-47.88267,0,2020-03,© Google,False,,A,0,interior_superquadra_136_A.jpg
+interior_superquadra,136,-15.779397,-47.88267,0,2020-03,© Google,False,,B,180,interior_superquadra_136_B.jpg
+interior_superquadra,137,-15.774985,-47.883468,90,2026-07,© Google,False,,A,90,interior_superquadra_137_A.jpg
+interior_superquadra,137,-15.774985,-47.883468,90,2026-07,© Google,False,,B,270,interior_superquadra_137_B.jpg
+interior_superquadra,138,-15.772514,-47.883134,180,2024-06,© Google,False,,A,180,interior_superquadra_138_A.jpg
+interior_superquadra,138,-15.772514,-47.883134,180,2024-06,© Google,False,,B,0,interior_superquadra_138_B.jpg
+interior_superquadra,139,-15.769288,-47.883583,0,2024-06,© 2026 Google,False,Ad6ThKgxggHWFCtzVNjeIA,A,0,interior_superquadra_139_A.jpg
+interior_superquadra,139,-15.769288,-47.883583,0,2024-06,© 2026 Google,False,Ad6ThKgxggHWFCtzVNjeIA,B,180,interior_superquadra_139_B.jpg
+interior_superquadra,140,-15.765644,-47.88413,0,2026-07,© Google,False,,A,0,interior_superquadra_140_A.jpg
+interior_superquadra,140,-15.765644,-47.88413,0,2026-07,© Google,False,,B,180,interior_superquadra_140_B.jpg
+interior_superquadra,141,-15.76311,-47.885555,90,2024-06,© Google,False,,A,90,interior_superquadra_141_A.jpg
+interior_superquadra,141,-15.76311,-47.885555,90,2024-06,© Google,False,,B,270,interior_superquadra_141_B.jpg
+interior_superquadra,142,-15.759749,-47.886783,180,2024-06,© Google,False,,A,180,interior_superquadra_142_A.jpg
+interior_superquadra,142,-15.759749,-47.886783,180,2024-06,© Google,False,,B,0,interior_superquadra_142_B.jpg
+interior_superquadra,143,-15.7573,-47.887767,180,2024-06,© Google,False,,A,180,interior_superquadra_143_A.jpg
+interior_superquadra,143,-15.7573,-47.887767,180,2024-06,© Google,False,,B,0,interior_superquadra_143_B.jpg
+interior_superquadra,144,-15.754349,-47.888248,270,2024-06,© Google,False,,A,270,interior_superquadra_144_A.jpg
+interior_superquadra,144,-15.754349,-47.888248,270,2024-06,© Google,False,,B,90,interior_superquadra_144_B.jpg
+interior_superquadra,145,-15.750551,-47.890083,90,2024-06,© Google,False,,A,90,interior_superquadra_145_A.jpg
+interior_superquadra,145,-15.750551,-47.890083,90,2024-06,© Google,False,,B,270,interior_superquadra_145_B.jpg
+interior_superquadra,146,-15.748054,-47.890952,90,2024-06,© Google,False,,A,90,interior_superquadra_146_A.jpg
+interior_superquadra,146,-15.748054,-47.890952,90,2024-06,© Google,False,,B,270,interior_superquadra_146_B.jpg
+interior_superquadra,147,-15.744487,-47.892576,270,2024-06,© Google,False,,A,270,interior_superquadra_147_A.jpg
+interior_superquadra,147,-15.744487,-47.892576,270,2024-06,© Google,False,,B,90,interior_superquadra_147_B.jpg
+interior_superquadra,148,-15.741946,-47.892234,270,2022-05,© Google,False,,A,270,interior_superquadra_148_A.jpg
+interior_superquadra,148,-15.741946,-47.892234,270,2022-05,© Google,False,,B,90,interior_superquadra_148_B.jpg
+interior_superquadra,149,-15.738405,-47.893125,180,2026-06,© Google,False,,A,180,interior_superquadra_149_A.jpg
+interior_superquadra,149,-15.738405,-47.893125,180,2026-06,© Google,False,,B,0,interior_superquadra_149_B.jpg
+interior_superquadra,150,-15.782307,-47.877866,270,2026-07,© Google,False,,A,270,interior_superquadra_150_A.jpg
+interior_superquadra,150,-15.782307,-47.877866,270,2026-07,© Google,False,,B,90,interior_superquadra_150_B.jpg
+escala_gregaria,1,-15.800783,-47.878345,90,2024-06,© Google,False,,A,90,escala_gregaria_01_A.jpg
+escala_gregaria,1,-15.800783,-47.878345,90,2024-06,© Google,False,,B,270,escala_gregaria_01_B.jpg
+escala_gregaria,2,-15.789608,-47.875778,135,2024-06,© Google,False,,A,135,escala_gregaria_02_A.jpg
+escala_gregaria,2,-15.789608,-47.875778,135,2024-06,© Google,False,,B,315,escala_gregaria_02_B.jpg
+escala_gregaria,3,-15.798896,-47.885996,0,2015-07,© Google,False,,A,0,escala_gregaria_03_A.jpg
+escala_gregaria,3,-15.798896,-47.885996,0,2015-07,© Google,False,,B,180,escala_gregaria_03_B.jpg
+escala_gregaria,4,-15.787904,-47.883609,0,2024-05,© Google,False,,A,0,escala_gregaria_04_A.jpg
+escala_gregaria,4,-15.787904,-47.883609,0,2024-05,© Google,False,,B,180,escala_gregaria_04_B.jpg
+escala_gregaria,5,-15.792274,-47.888986,0,2024-05,© Google,False,,A,0,escala_gregaria_05_A.jpg
+escala_gregaria,5,-15.792274,-47.888986,0,2024-05,© Google,False,,B,180,escala_gregaria_05_B.jpg
+escala_gregaria,6,-15.796612,-47.885524,45,2024-06,© Google,False,,A,45,escala_gregaria_06_A.jpg
+escala_gregaria,6,-15.796612,-47.885524,45,2024-06,© Google,False,,B,225,escala_gregaria_06_B.jpg
+escala_gregaria,7,-15.793803,-47.894775,90,2024-06,© 2026 Google,False,t6KqeKLmfE0qxc8CnUL4GQ,A,90,escala_gregaria_07_A.jpg
+escala_gregaria,7,-15.793803,-47.894775,90,2024-06,© 2026 Google,False,t6KqeKLmfE0qxc8CnUL4GQ,B,270,escala_gregaria_07_B.jpg
+escala_gregaria,8,-15.793617,-47.88697,0,2026-08,© 2026 Google,False,fXS6lrPNJw4-eXTaFUOTBw,A,0,escala_gregaria_08_A.jpg
+escala_gregaria,8,-15.793617,-47.88697,0,2026-08,© 2026 Google,False,fXS6lrPNJw4-eXTaFUOTBw,B,180,escala_gregaria_08_B.jpg
+escala_gregaria,9,-15.79241,-47.890281,45,2020-03,© Google,False,,A,45,escala_gregaria_09_A.jpg
+escala_gregaria,9,-15.79241,-47.890281,45,2020-03,© Google,False,,B,225,escala_gregaria_09_B.jpg
+escala_gregaria,10,-15.790424,-47.887788,90,2019-06,© Google,False,,A,90,escala_gregaria_10_A.jpg
+escala_gregaria,10,-15.790424,-47.887788,90,2019-06,© Google,False,,B,270,escala_gregaria_10_B.jpg
+escala_gregaria,11,-15.796352,-47.885402,90,2024-06,© Google,False,,A,90,escala_gregaria_11_A.jpg
+escala_gregaria,11,-15.796352,-47.885402,90,2024-06,© Google,False,,B,270,escala_gregaria_11_B.jpg
+escala_gregaria,12,-15.795163,-47.885705,45,2020-03,© Google,False,,A,45,escala_gregaria_12_A.jpg
+escala_gregaria,12,-15.795163,-47.885705,45,2020-03,© Google,False,,B,225,escala_gregaria_12_B.jpg
+escala_gregaria,13,-15.790195,-47.888483,0,2024-05,© Google,False,,A,0,escala_gregaria_13_A.jpg
+escala_gregaria,13,-15.790195,-47.888483,0,2024-05,© Google,False,,B,180,escala_gregaria_13_B.jpg
+escala_gregaria,14,-15.787912,-47.874951,0,2024-05,© Google,False,,A,0,escala_gregaria_14_A.jpg
+escala_gregaria,14,-15.787912,-47.874951,0,2024-05,© Google,False,,B,180,escala_gregaria_14_B.jpg
+escala_gregaria,15,-15.799439,-47.890587,135,2022-03,© Google,False,,A,135,escala_gregaria_15_A.jpg
+escala_gregaria,15,-15.799439,-47.890587,135,2022-03,© Google,False,,B,315,escala_gregaria_15_B.jpg
+escala_gregaria,16,-15.789776,-47.891905,45,2024-05,© Google,False,,A,45,escala_gregaria_16_A.jpg
+escala_gregaria,16,-15.789776,-47.891905,45,2024-05,© Google,False,,B,225,escala_gregaria_16_B.jpg
+escala_gregaria,17,-15.796587,-47.887392,90,2024-05,© Google,False,,A,90,escala_gregaria_17_A.jpg
+escala_gregaria,17,-15.796587,-47.887392,90,2024-05,© Google,False,,B,270,escala_gregaria_17_B.jpg
+escala_gregaria,18,-15.798154,-47.883659,135,2025-12,© Google,False,,A,135,escala_gregaria_18_A.jpg
+escala_gregaria,18,-15.798154,-47.883659,135,2025-12,© Google,False,,B,315,escala_gregaria_18_B.jpg
+escala_gregaria,19,-15.804578,-47.874517,90,2026-02,© Google,False,,A,90,escala_gregaria_19_A.jpg
+escala_gregaria,19,-15.804578,-47.874517,90,2026-02,© Google,False,,B,270,escala_gregaria_19_B.jpg
+escala_gregaria,20,-15.787052,-47.876719,0,2024-05,© Google,False,,A,0,escala_gregaria_20_A.jpg
+escala_gregaria,20,-15.787052,-47.876719,0,2024-05,© Google,False,,B,180,escala_gregaria_20_B.jpg
+escala_gregaria,21,-15.798924,-47.886346,0,2024-05,© Google,False,,A,0,escala_gregaria_21_A.jpg
+escala_gregaria,21,-15.798924,-47.886346,0,2024-05,© Google,False,,B,180,escala_gregaria_21_B.jpg
+escala_gregaria,22,-15.792356,-47.892307,45,2025-01,© Google,False,,A,45,escala_gregaria_22_A.jpg
+escala_gregaria,22,-15.792356,-47.892307,45,2025-01,© Google,False,,B,225,escala_gregaria_22_B.jpg
+escala_gregaria,23,-15.790175,-47.890214,0,2026-08,© 2026 Google,False,K40GETEtjcKCEKSbG6vvDw,A,0,escala_gregaria_23_A.jpg
+escala_gregaria,23,-15.790175,-47.890214,0,2026-08,© 2026 Google,False,K40GETEtjcKCEKSbG6vvDw,B,180,escala_gregaria_23_B.jpg
+escala_gregaria,24,-15.796997,-47.883128,0,2024-06,© Google,False,,A,0,escala_gregaria_24_A.jpg
+escala_gregaria,24,-15.796997,-47.883128,0,2024-06,© Google,False,,B,180,escala_gregaria_24_B.jpg
+escala_gregaria,25,-15.808046,-47.888357,0,2016-12,© Google,False,,A,0,escala_gregaria_25_A.jpg
+escala_gregaria,25,-15.808046,-47.888357,0,2016-12,© Google,False,,B,180,escala_gregaria_25_B.jpg
+escala_gregaria,26,-15.789008,-47.875486,135,2024-06,© Google,False,,A,135,escala_gregaria_26_A.jpg
+escala_gregaria,26,-15.789008,-47.875486,135,2024-06,© Google,False,,B,315,escala_gregaria_26_B.jpg
+escala_gregaria,27,-15.795221,-47.88653,135,2019-06,© Google,False,,A,135,escala_gregaria_27_A.jpg
+escala_gregaria,27,-15.795221,-47.88653,135,2019-06,© Google,False,,B,315,escala_gregaria_27_B.jpg
+escala_gregaria,28,-15.790443,-47.887313,135,2024-05,© Google,False,,A,135,escala_gregaria_28_A.jpg
+escala_gregaria,28,-15.790443,-47.887313,135,2024-05,© Google,False,,B,315,escala_gregaria_28_B.jpg
+escala_gregaria,29,-15.796148,-47.88759,45,2019-06,© Google,False,,A,45,escala_gregaria_29_A.jpg
+escala_gregaria,29,-15.796148,-47.88759,45,2019-06,© Google,False,,B,225,escala_gregaria_29_B.jpg
+escala_gregaria,30,-15.8024,-47.877322,45,2024-06,© Google,False,,A,45,escala_gregaria_30_A.jpg
+escala_gregaria,30,-15.8024,-47.877322,45,2024-06,© Google,False,,B,225,escala_gregaria_30_B.jpg
+escala_gregaria,31,-15.787611,-47.8782,0,2024-06,© Google,False,,A,0,escala_gregaria_31_A.jpg
+escala_gregaria,31,-15.787611,-47.8782,0,2024-06,© Google,False,,B,180,escala_gregaria_31_B.jpg
+escala_gregaria,32,-15.799451,-47.885513,135,2025-12,© Google,False,,A,135,escala_gregaria_32_A.jpg
+escala_gregaria,32,-15.799451,-47.885513,135,2025-12,© Google,False,,B,315,escala_gregaria_32_B.jpg
+escala_gregaria,33,-15.796564,-47.891121,135,2024-05,© Google,False,,A,135,escala_gregaria_33_A.jpg
+escala_gregaria,33,-15.796564,-47.891121,135,2024-05,© Google,False,,B,315,escala_gregaria_33_B.jpg
+escala_gregaria,34,-15.795924,-47.885208,135,2024-06,© Google,False,,A,135,escala_gregaria_34_A.jpg
+escala_gregaria,34,-15.795924,-47.885208,135,2024-06,© Google,False,,B,315,escala_gregaria_34_B.jpg
+escala_gregaria,35,-15.798125,-47.885473,0,2019-06,© 2026 Google,False,JDDpRuFCLtsAdivAAXGKxA,A,0,escala_gregaria_35_A.jpg
+escala_gregaria,35,-15.798125,-47.885473,0,2019-06,© 2026 Google,False,JDDpRuFCLtsAdivAAXGKxA,B,180,escala_gregaria_35_B.jpg
+escala_gregaria,36,-15.795503,-47.881809,45,2021-08,© Google,False,,A,45,escala_gregaria_36_A.jpg
+escala_gregaria,36,-15.795503,-47.881809,45,2021-08,© Google,False,,B,225,escala_gregaria_36_B.jpg
+escala_gregaria,37,-15.78897,-47.884863,0,2019-06,© 2026 Google,False,w0z4InapL9VC1NBzexXeoQ,A,0,escala_gregaria_37_A.jpg
+escala_gregaria,37,-15.78897,-47.884863,0,2019-06,© 2026 Google,False,w0z4InapL9VC1NBzexXeoQ,B,180,escala_gregaria_37_B.jpg
+escala_gregaria,38,-15.79562,-47.892302,0,2023-06,© Google,False,,A,0,escala_gregaria_38_A.jpg
+escala_gregaria,38,-15.79562,-47.892302,0,2023-06,© Google,False,,B,180,escala_gregaria_38_B.jpg
+escala_gregaria,39,-15.795928,-47.885502,0,2024-06,© Google,False,,A,0,escala_gregaria_39_A.jpg
+escala_gregaria,39,-15.795928,-47.885502,0,2024-06,© Google,False,,B,180,escala_gregaria_39_B.jpg
+escala_gregaria,40,-15.803356,-47.880596,90,2024-05,© Google,False,,A,90,escala_gregaria_40_A.jpg
+escala_gregaria,40,-15.803356,-47.880596,90,2024-05,© Google,False,,B,270,escala_gregaria_40_B.jpg
+escala_gregaria,41,-15.788084,-47.890224,135,2023-06,© Google,False,,A,135,escala_gregaria_41_A.jpg
+escala_gregaria,41,-15.788084,-47.890224,135,2023-06,© Google,False,,B,315,escala_gregaria_41_B.jpg
+escala_gregaria,42,-15.792156,-47.892377,135,2026-07,© Google,False,,A,135,escala_gregaria_42_A.jpg
+escala_gregaria,42,-15.792156,-47.892377,135,2026-07,© Google,False,,B,315,escala_gregaria_42_B.jpg
+escala_gregaria,43,-15.788097,-47.885744,90,2020-03,© Google,False,,A,90,escala_gregaria_43_A.jpg
+escala_gregaria,43,-15.788097,-47.885744,90,2020-03,© Google,False,,B,270,escala_gregaria_43_B.jpg
+escala_gregaria,44,-15.79754,-47.88334,45,2024-06,© Google,False,,A,45,escala_gregaria_44_A.jpg
+escala_gregaria,44,-15.79754,-47.88334,45,2024-06,© Google,False,,B,225,escala_gregaria_44_B.jpg
+escala_gregaria,45,-15.803195,-47.88989,90,2026-08,© 2026 Google,False,-JP9ot3OYFi8OJ54b8I6-A,A,90,escala_gregaria_45_A.jpg
+escala_gregaria,45,-15.803195,-47.88989,90,2026-08,© 2026 Google,False,-JP9ot3OYFi8OJ54b8I6-A,B,270,escala_gregaria_45_B.jpg
+escala_gregaria,46,-15.786864,-47.87733,45,2024-05,© Google,False,,A,45,escala_gregaria_46_A.jpg
+escala_gregaria,46,-15.786864,-47.87733,45,2024-05,© Google,False,,B,225,escala_gregaria_46_B.jpg
+escala_gregaria,47,-15.797369,-47.891378,0,2020-02,© Google,False,,A,0,escala_gregaria_47_A.jpg
+escala_gregaria,47,-15.797369,-47.891378,0,2020-02,© Google,False,,B,180,escala_gregaria_47_B.jpg
+escala_gregaria,48,-15.793635,-47.893747,90,2024-05,© Google,False,,A,90,escala_gregaria_48_A.jpg
+escala_gregaria,48,-15.793635,-47.893747,90,2024-05,© Google,False,,B,270,escala_gregaria_48_B.jpg
+escala_gregaria,49,-15.796233,-47.885428,90,2024-06,© 2026 Google,False,LW6tTPf8G2sECQFx6tN2_Q,A,90,escala_gregaria_49_A.jpg
+escala_gregaria,49,-15.796233,-47.885428,90,2024-06,© 2026 Google,False,LW6tTPf8G2sECQFx6tN2_Q,B,270,escala_gregaria_49_B.jpg
+escala_gregaria,50,-15.799127,-47.877186,90,2016-10,© Google,False,,A,90,escala_gregaria_50_A.jpg
+escala_gregaria,50,-15.799127,-47.877186,90,2016-10,© Google,False,,B,270,escala_gregaria_50_B.jpg
+escala_gregaria,51,-15.787744,-47.875226,0,2024-05,© Google,False,,A,0,escala_gregaria_51_A.jpg
+escala_gregaria,51,-15.787744,-47.875226,0,2024-05,© Google,False,,B,180,escala_gregaria_51_B.jpg
+escala_gregaria,52,-15.788579,-47.886162,0,2026-08,© 2026 Google,False,k6dWlxHfZ-I5_nRNWX1tiA,A,0,escala_gregaria_52_A.jpg
+escala_gregaria,52,-15.788579,-47.886162,0,2026-08,© 2026 Google,False,k6dWlxHfZ-I5_nRNWX1tiA,B,180,escala_gregaria_52_B.jpg
+escala_gregaria,53,-15.792166,-47.892016,135,2024-05,© Google,False,,A,135,escala_gregaria_53_A.jpg
+escala_gregaria,53,-15.792166,-47.892016,135,2024-05,© Google,False,,B,315,escala_gregaria_53_B.jpg
+escala_gregaria,54,-15.795435,-47.885411,90,2020-03,© 2026 Google,False,LLlEiUjxOoivnZG258e92Q,A,90,escala_gregaria_54_A.jpg
+escala_gregaria,54,-15.795435,-47.885411,90,2020-03,© 2026 Google,False,LLlEiUjxOoivnZG258e92Q,B,270,escala_gregaria_54_B.jpg
+escala_gregaria,55,-15.799304,-47.885534,45,2025-12,© Google,False,,A,45,escala_gregaria_55_A.jpg
+escala_gregaria,55,-15.799304,-47.885534,45,2025-12,© Google,False,,B,225,escala_gregaria_55_B.jpg
+escala_gregaria,56,-15.788607,-47.888569,45,2026-07,© Google,False,,A,45,escala_gregaria_56_A.jpg
+escala_gregaria,56,-15.788607,-47.888569,45,2026-07,© Google,False,,B,225,escala_gregaria_56_B.jpg
+escala_gregaria,57,-15.789686,-47.886426,90,2024-05,© Google,False,,A,90,escala_gregaria_57_A.jpg
+escala_gregaria,57,-15.789686,-47.886426,90,2024-05,© Google,False,,B,270,escala_gregaria_57_B.jpg
+escala_gregaria,58,-15.796613,-47.885578,0,2024-06,© Google,False,,A,0,escala_gregaria_58_A.jpg
+escala_gregaria,58,-15.796613,-47.885578,0,2024-06,© Google,False,,B,180,escala_gregaria_58_B.jpg
+escala_gregaria,59,-15.796691,-47.884477,0,2026-08,© 2026 Google,False,RB0vpfKZSN7QkvQa9Pw0aQ,A,0,escala_gregaria_59_A.jpg
+escala_gregaria,59,-15.796691,-47.884477,0,2026-08,© 2026 Google,False,RB0vpfKZSN7QkvQa9Pw0aQ,B,180,escala_gregaria_59_B.jpg
+escala_gregaria,60,-15.796641,-47.885374,45,2024-06,© Google,False,,A,45,escala_gregaria_60_A.jpg
+escala_gregaria,60,-15.796641,-47.885374,45,2024-06,© Google,False,,B,225,escala_gregaria_60_B.jpg
+escala_gregaria,61,-15.793798,-47.891111,0,2020-02,© Google,False,,A,0,escala_gregaria_61_A.jpg
+escala_gregaria,61,-15.793798,-47.891111,0,2020-02,© Google,False,,B,180,escala_gregaria_61_B.jpg
+escala_gregaria,62,-15.788788,-47.884935,135,2019-06,© Google,False,,A,135,escala_gregaria_62_A.jpg
+escala_gregaria,62,-15.788788,-47.884935,135,2019-06,© Google,False,,B,315,escala_gregaria_62_B.jpg
+escala_gregaria,63,-15.79593,-47.885406,45,2024-06,© Google,False,,A,45,escala_gregaria_63_A.jpg
+escala_gregaria,63,-15.79593,-47.885406,45,2024-06,© Google,False,,B,225,escala_gregaria_63_B.jpg
+escala_gregaria,64,-15.798177,-47.884238,0,2024-05,© Google,False,,A,0,escala_gregaria_64_A.jpg
+escala_gregaria,64,-15.798177,-47.884238,0,2024-05,© Google,False,,B,180,escala_gregaria_64_B.jpg
+escala_gregaria,65,-15.798453,-47.87701,45,2024-06,© Google,False,,A,45,escala_gregaria_65_A.jpg
+escala_gregaria,65,-15.798453,-47.87701,45,2024-06,© Google,False,,B,225,escala_gregaria_65_B.jpg
+escala_gregaria,66,-15.78892,-47.878918,0,2024-06,© Google,False,,A,0,escala_gregaria_66_A.jpg
+escala_gregaria,66,-15.78892,-47.878918,0,2024-06,© Google,False,,B,180,escala_gregaria_66_B.jpg
+escala_gregaria,67,-15.787612,-47.885887,0,2020-03,© Google,False,,A,0,escala_gregaria_67_A.jpg
+escala_gregaria,67,-15.787612,-47.885887,0,2020-03,© Google,False,,B,180,escala_gregaria_67_B.jpg
+escala_gregaria,68,-15.79526,-47.88739,45,2014-06,© Google,False,,A,45,escala_gregaria_68_A.jpg
+escala_gregaria,68,-15.79526,-47.88739,45,2014-06,© Google,False,,B,225,escala_gregaria_68_B.jpg
+escala_gregaria,69,-15.788559,-47.886352,90,2023-06,© Google,False,,A,90,escala_gregaria_69_A.jpg
+escala_gregaria,69,-15.788559,-47.886352,90,2023-06,© Google,False,,B,270,escala_gregaria_69_B.jpg
+escala_gregaria,70,-15.795506,-47.885305,45,2020-03,© Google,False,,A,45,escala_gregaria_70_A.jpg
+escala_gregaria,70,-15.795506,-47.885305,45,2020-03,© Google,False,,B,225,escala_gregaria_70_B.jpg
+escala_gregaria,71,-15.78778,-47.887104,45,2011-08,© Google,False,,A,45,escala_gregaria_71_A.jpg
+escala_gregaria,71,-15.78778,-47.887104,45,2011-08,© Google,False,,B,225,escala_gregaria_71_B.jpg
+escala_gregaria,72,-15.796065,-47.887422,0,2019-06,© Google,False,,A,0,escala_gregaria_72_A.jpg
+escala_gregaria,72,-15.796065,-47.887422,0,2019-06,© Google,False,,B,180,escala_gregaria_72_B.jpg
+escala_gregaria,73,-15.788403,-47.884385,135,2024-05,© Google,False,,A,135,escala_gregaria_73_A.jpg
+escala_gregaria,73,-15.788403,-47.884385,135,2024-05,© Google,False,,B,315,escala_gregaria_73_B.jpg
+escala_gregaria,74,-15.797363,-47.885541,135,2024-05,© Google,False,,A,135,escala_gregaria_74_A.jpg
+escala_gregaria,74,-15.797363,-47.885541,135,2024-05,© Google,False,,B,315,escala_gregaria_74_B.jpg
+escala_gregaria,75,-15.800226,-47.891347,0,2023-06,© Google,False,,A,0,escala_gregaria_75_A.jpg
+escala_gregaria,75,-15.800226,-47.891347,0,2023-06,© Google,False,,B,180,escala_gregaria_75_B.jpg
+escala_gregaria,76,-15.787414,-47.878777,0,2024-06,© Google,False,,A,0,escala_gregaria_76_A.jpg
+escala_gregaria,76,-15.787414,-47.878777,0,2024-06,© Google,False,,B,180,escala_gregaria_76_B.jpg
+escala_gregaria,77,-15.798351,-47.889162,45,2024-05,© Google,False,,A,45,escala_gregaria_77_A.jpg
+escala_gregaria,77,-15.798351,-47.889162,45,2024-05,© Google,False,,B,225,escala_gregaria_77_B.jpg
+escala_gregaria,78,-15.786877,-47.886343,135,2019-06,© Google,False,,A,135,escala_gregaria_78_A.jpg
+escala_gregaria,78,-15.786877,-47.886343,135,2019-06,© Google,False,,B,315,escala_gregaria_78_B.jpg
+escala_gregaria,79,-15.794251,-47.893981,0,2023-06,© Google,False,,A,0,escala_gregaria_79_A.jpg
+escala_gregaria,79,-15.794251,-47.893981,0,2023-06,© Google,False,,B,180,escala_gregaria_79_B.jpg
+escala_gregaria,80,-15.790196,-47.887655,90,2019-06,© Google,False,,A,90,escala_gregaria_80_A.jpg
+escala_gregaria,80,-15.790196,-47.887655,90,2019-06,© Google,False,,B,270,escala_gregaria_80_B.jpg
+escala_gregaria,81,-15.795419,-47.885172,0,2024-06,© 2026 Google,False,vKeuIrkuobLrpf18JQmJpw,A,0,escala_gregaria_81_A.jpg
+escala_gregaria,81,-15.795419,-47.885172,0,2024-06,© 2026 Google,False,vKeuIrkuobLrpf18JQmJpw,B,180,escala_gregaria_81_B.jpg
+escala_gregaria,82,-15.796815,-47.883051,0,2024-06,© Google,False,,A,0,escala_gregaria_82_A.jpg
+escala_gregaria,82,-15.796815,-47.883051,0,2024-06,© Google,False,,B,180,escala_gregaria_82_B.jpg
+escala_gregaria,83,-15.789158,-47.874104,135,2024-06,© Google,False,,A,135,escala_gregaria_83_A.jpg
+escala_gregaria,83,-15.789158,-47.874104,135,2024-06,© Google,False,,B,315,escala_gregaria_83_B.jpg
+escala_gregaria,84,-15.788244,-47.88206,45,2024-05,© Google,False,,A,45,escala_gregaria_84_A.jpg
+escala_gregaria,84,-15.788244,-47.88206,45,2024-05,© Google,False,,B,225,escala_gregaria_84_B.jpg
+escala_gregaria,85,-15.795951,-47.888361,90,2024-05,© Google,False,,A,90,escala_gregaria_85_A.jpg
+escala_gregaria,85,-15.795951,-47.888361,90,2024-05,© Google,False,,B,270,escala_gregaria_85_B.jpg
+escala_gregaria,86,-15.788417,-47.887118,135,2023-06,© Google,False,,A,135,escala_gregaria_86_A.jpg
+escala_gregaria,86,-15.788417,-47.887118,135,2023-06,© Google,False,,B,315,escala_gregaria_86_B.jpg
+escala_gregaria,87,-15.796484,-47.88553,45,2024-06,© Google,False,,A,45,escala_gregaria_87_A.jpg
+escala_gregaria,87,-15.796484,-47.88553,45,2024-06,© Google,False,,B,225,escala_gregaria_87_B.jpg
+escala_gregaria,88,-15.799354,-47.881063,45,2023-06,© Google,False,,A,45,escala_gregaria_88_A.jpg
+escala_gregaria,88,-15.799354,-47.881063,45,2023-06,© Google,False,,B,225,escala_gregaria_88_B.jpg
+escala_gregaria,89,-15.789067,-47.875876,90,2024-06,© Google,False,,A,90,escala_gregaria_89_A.jpg
+escala_gregaria,89,-15.789067,-47.875876,90,2024-06,© Google,False,,B,270,escala_gregaria_89_B.jpg
+escala_gregaria,90,-15.795403,-47.885531,135,2020-03,© 2026 Google,False,0cOdI_RIC3uMumRNjYUhDw,A,135,escala_gregaria_90_A.jpg
+escala_gregaria,90,-15.795403,-47.885531,135,2020-03,© 2026 Google,False,0cOdI_RIC3uMumRNjYUhDw,B,315,escala_gregaria_90_B.jpg
+escala_gregaria,91,-15.789458,-47.884499,135,2023-06,© Google,False,,A,135,escala_gregaria_91_A.jpg
+escala_gregaria,91,-15.789458,-47.884499,135,2023-06,© Google,False,,B,315,escala_gregaria_91_B.jpg
+escala_gregaria,92,-15.788896,-47.890938,45,2020-03,© Google,False,,A,45,escala_gregaria_92_A.jpg
+escala_gregaria,92,-15.788896,-47.890938,45,2020-03,© Google,False,,B,225,escala_gregaria_92_B.jpg
+escala_gregaria,93,-15.797042,-47.885113,90,2024-06,© Google,False,,A,90,escala_gregaria_93_A.jpg
+escala_gregaria,93,-15.797042,-47.885113,90,2024-06,© Google,False,,B,270,escala_gregaria_93_B.jpg
+escala_gregaria,94,-15.797444,-47.885497,0,2019-06,© Google,False,,A,0,escala_gregaria_94_A.jpg
+escala_gregaria,94,-15.797444,-47.885497,0,2019-06,© Google,False,,B,180,escala_gregaria_94_B.jpg
+escala_gregaria,95,-15.787982,-47.874819,0,2024-06,© Google,False,,A,0,escala_gregaria_95_A.jpg
+escala_gregaria,95,-15.787982,-47.874819,0,2024-06,© Google,False,,B,180,escala_gregaria_95_B.jpg
+escala_gregaria,96,-15.788181,-47.88712,0,2023-06,© Google,False,,A,0,escala_gregaria_96_A.jpg
+escala_gregaria,96,-15.788181,-47.88712,0,2023-06,© Google,False,,B,180,escala_gregaria_96_B.jpg
+escala_gregaria,97,-15.788807,-47.888332,90,2015-07,© Google,False,,A,90,escala_gregaria_97_A.jpg
+escala_gregaria,97,-15.788807,-47.888332,90,2015-07,© Google,False,,B,270,escala_gregaria_97_B.jpg
+escala_gregaria,98,-15.795595,-47.885202,135,2024-06,© Google,False,,A,135,escala_gregaria_98_A.jpg
+escala_gregaria,98,-15.795595,-47.885202,135,2024-06,© Google,False,,B,315,escala_gregaria_98_B.jpg
+escala_gregaria,99,-15.798129,-47.885852,45,2019-06,© Google,False,,A,45,escala_gregaria_99_A.jpg
+escala_gregaria,99,-15.798129,-47.885852,45,2019-06,© Google,False,,B,225,escala_gregaria_99_B.jpg
+escala_gregaria,100,-15.800106,-47.886543,90,2024-05,© Google,False,,A,90,escala_gregaria_100_A.jpg
+escala_gregaria,100,-15.800106,-47.886543,90,2024-05,© Google,False,,B,270,escala_gregaria_100_B.jpg
+escala_gregaria,101,-15.789665,-47.87914,135,2026-08,© 2026 Google,False,7hT0W9LJG27i7oRVDmiOZw,A,135,escala_gregaria_101_A.jpg
+escala_gregaria,101,-15.789665,-47.87914,135,2026-08,© 2026 Google,False,7hT0W9LJG27i7oRVDmiOZw,B,315,escala_gregaria_101_B.jpg
+escala_gregaria,102,-15.79527,-47.885953,0,2024-05,© Google,False,,A,0,escala_gregaria_102_A.jpg
+escala_gregaria,102,-15.79527,-47.885953,0,2024-05,© Google,False,,B,180,escala_gregaria_102_B.jpg
+escala_gregaria,103,-15.789816,-47.885738,135,2024-05,© Google,False,,A,135,escala_gregaria_103_A.jpg
+escala_gregaria,103,-15.789816,-47.885738,135,2024-05,© Google,False,,B,315,escala_gregaria_103_B.jpg
+escala_gregaria,104,-15.789676,-47.891995,135,2024-05,© Google,False,,A,135,escala_gregaria_104_A.jpg
+escala_gregaria,104,-15.789676,-47.891995,135,2024-05,© Google,False,,B,315,escala_gregaria_104_B.jpg
+escala_gregaria,105,-15.795471,-47.886491,90,2019-06,© Google,False,,A,90,escala_gregaria_105_A.jpg
+escala_gregaria,105,-15.795471,-47.886491,90,2019-06,© Google,False,,B,270,escala_gregaria_105_B.jpg
+escala_gregaria,106,-15.808133,-47.885791,0,2016-08,© Google,False,,A,0,escala_gregaria_106_A.jpg
+escala_gregaria,106,-15.808133,-47.885791,0,2016-08,© Google,False,,B,180,escala_gregaria_106_B.jpg
+escala_gregaria,107,-15.799689,-47.88837,45,2024-06,© Google,False,,A,45,escala_gregaria_107_A.jpg
+escala_gregaria,107,-15.799689,-47.88837,45,2024-06,© Google,False,,B,225,escala_gregaria_107_B.jpg
+escala_gregaria,108,-15.788283,-47.891088,0,2016-10,© Google,False,,A,0,escala_gregaria_108_A.jpg
+escala_gregaria,108,-15.788283,-47.891088,0,2016-10,© Google,False,,B,180,escala_gregaria_108_B.jpg
+escala_gregaria,109,-15.796995,-47.890709,45,2015-07,© Google,False,,A,45,escala_gregaria_109_A.jpg
+escala_gregaria,109,-15.796995,-47.890709,45,2015-07,© Google,False,,B,225,escala_gregaria_109_B.jpg
+escala_gregaria,110,-15.789219,-47.887844,135,2020-03,© Google,False,,A,135,escala_gregaria_110_A.jpg
+escala_gregaria,110,-15.789219,-47.887844,135,2020-03,© Google,False,,B,315,escala_gregaria_110_B.jpg
+escala_gregaria,111,-15.796688,-47.885252,0,2024-05,© Google,False,,A,0,escala_gregaria_111_A.jpg
+escala_gregaria,111,-15.796688,-47.885252,0,2024-05,© Google,False,,B,180,escala_gregaria_111_B.jpg
+escala_gregaria,112,-15.795047,-47.885888,45,2024-05,© Google,False,,A,45,escala_gregaria_112_A.jpg
+escala_gregaria,112,-15.795047,-47.885888,45,2024-05,© Google,False,,B,225,escala_gregaria_112_B.jpg
+escala_gregaria,113,-15.787642,-47.879485,90,2024-06,© Google,False,,A,90,escala_gregaria_113_A.jpg
+escala_gregaria,113,-15.787642,-47.879485,90,2024-06,© Google,False,,B,270,escala_gregaria_113_B.jpg
+escala_gregaria,114,-15.797795,-47.891307,135,2021-08,© Google,False,,A,135,escala_gregaria_114_A.jpg
+escala_gregaria,114,-15.797795,-47.891307,135,2021-08,© Google,False,,B,315,escala_gregaria_114_B.jpg
+escala_gregaria,115,-15.794018,-47.891537,135,2020-02,© 2026 Google,False,HeikF2JYLGd_MK2f7TL5Zg,A,135,escala_gregaria_115_A.jpg
+escala_gregaria,115,-15.794018,-47.891537,135,2020-02,© 2026 Google,False,HeikF2JYLGd_MK2f7TL5Zg,B,315,escala_gregaria_115_B.jpg
+escala_gregaria,116,-15.789408,-47.891932,45,2026-06,© Google,False,,A,45,escala_gregaria_116_A.jpg
+escala_gregaria,116,-15.789408,-47.891932,45,2026-06,© Google,False,,B,225,escala_gregaria_116_B.jpg
+escala_gregaria,117,-15.79532,-47.88492,135,2024-06,© Google,False,,A,135,escala_gregaria_117_A.jpg
+escala_gregaria,117,-15.79532,-47.88492,135,2024-06,© Google,False,,B,315,escala_gregaria_117_B.jpg
+escala_gregaria,118,-15.78971,-47.879361,135,2024-06,© Google,False,,A,135,escala_gregaria_118_A.jpg
+escala_gregaria,118,-15.78971,-47.879361,135,2024-06,© Google,False,,B,315,escala_gregaria_118_B.jpg
+escala_gregaria,119,-15.797891,-47.890136,45,2024-05,© Google,False,,A,45,escala_gregaria_119_A.jpg
+escala_gregaria,119,-15.797891,-47.890136,45,2024-05,© Google,False,,B,225,escala_gregaria_119_B.jpg
+escala_gregaria,120,-15.789413,-47.884231,0,2024-05,© 2026 Google,False,hU414_Z9w5T-vpJoVXZ2Ag,A,0,escala_gregaria_120_A.jpg
+escala_gregaria,120,-15.789413,-47.884231,0,2024-05,© 2026 Google,False,hU414_Z9w5T-vpJoVXZ2Ag,B,180,escala_gregaria_120_B.jpg
+escala_gregaria,121,-15.794233,-47.8896,90,2019-06,© Google,False,,A,90,escala_gregaria_121_A.jpg
+escala_gregaria,121,-15.794233,-47.8896,90,2019-06,© Google,False,,B,270,escala_gregaria_121_B.jpg
+escala_gregaria,122,-15.788663,-47.886476,90,2023-06,© Google,False,,A,90,escala_gregaria_122_A.jpg
+escala_gregaria,122,-15.788663,-47.886476,90,2023-06,© Google,False,,B,270,escala_gregaria_122_B.jpg
+escala_gregaria,123,-15.796433,-47.885297,45,2024-06,© Google,False,,A,45,escala_gregaria_123_A.jpg
+escala_gregaria,123,-15.796433,-47.885297,45,2024-06,© Google,False,,B,225,escala_gregaria_123_B.jpg
+escala_gregaria,124,-15.796172,-47.893361,0,2023-06,© Google,False,,A,0,escala_gregaria_124_A.jpg
+escala_gregaria,124,-15.796172,-47.893361,0,2023-06,© Google,False,,B,180,escala_gregaria_124_B.jpg
+escala_gregaria,125,-15.786052,-47.882661,45,2024-06,© Google,False,,A,45,escala_gregaria_125_A.jpg
+escala_gregaria,125,-15.786052,-47.882661,45,2024-06,© Google,False,,B,225,escala_gregaria_125_B.jpg
+escala_gregaria,126,-15.795066,-47.887449,135,2014-06,© Google,False,,A,135,escala_gregaria_126_A.jpg
+escala_gregaria,126,-15.795066,-47.887449,135,2014-06,© Google,False,,B,315,escala_gregaria_126_B.jpg
+escala_gregaria,127,-15.790344,-47.887957,0,2026-08,© 2026 Google,False,GxnJEe8ucNDyuCRG-WRzKg,A,0,escala_gregaria_127_A.jpg
+escala_gregaria,127,-15.790344,-47.887957,0,2026-08,© 2026 Google,False,GxnJEe8ucNDyuCRG-WRzKg,B,180,escala_gregaria_127_B.jpg
+escala_gregaria,128,-15.795459,-47.885215,0,2024-06,© Google,False,,A,0,escala_gregaria_128_A.jpg
+escala_gregaria,128,-15.795459,-47.885215,0,2024-06,© Google,False,,B,180,escala_gregaria_128_B.jpg
+escala_gregaria,129,-15.796651,-47.887931,45,2023-06,© Google,False,,A,45,escala_gregaria_129_A.jpg
+escala_gregaria,129,-15.796651,-47.887931,45,2023-06,© Google,False,,B,225,escala_gregaria_129_B.jpg
+escala_gregaria,130,-15.809203,-47.891791,135,2024-05,© Google,False,,A,135,escala_gregaria_130_A.jpg
+escala_gregaria,130,-15.809203,-47.891791,135,2024-05,© Google,False,,B,315,escala_gregaria_130_B.jpg
+escala_gregaria,131,-15.78751,-47.878059,90,2024-06,© 2026 Google,False,VKEXctUD9dw419m-Ih1hqg,A,90,escala_gregaria_131_A.jpg
+escala_gregaria,131,-15.78751,-47.878059,90,2024-06,© 2026 Google,False,VKEXctUD9dw419m-Ih1hqg,B,270,escala_gregaria_131_B.jpg
+escala_gregaria,132,-15.797459,-47.89038,45,2024-05,© Google,False,,A,45,escala_gregaria_132_A.jpg
+escala_gregaria,132,-15.797459,-47.89038,45,2024-05,© Google,False,,B,225,escala_gregaria_132_B.jpg
+escala_gregaria,133,-15.78889,-47.888901,45,2023-05,© Google,False,,A,45,escala_gregaria_133_A.jpg
+escala_gregaria,133,-15.78889,-47.888901,45,2023-05,© Google,False,,B,225,escala_gregaria_133_B.jpg
+escala_gregaria,134,-15.789828,-47.886926,0,2024-05,© Google,False,,A,0,escala_gregaria_134_A.jpg
+escala_gregaria,134,-15.789828,-47.886926,0,2024-05,© Google,False,,B,180,escala_gregaria_134_B.jpg
+escala_gregaria,135,-15.795751,-47.885332,135,2024-06,© 2026 Google,False,h87RqJYLAY2cjboVU9nRzw,A,135,escala_gregaria_135_A.jpg
+escala_gregaria,135,-15.795751,-47.885332,135,2024-06,© 2026 Google,False,h87RqJYLAY2cjboVU9nRzw,B,315,escala_gregaria_135_B.jpg
+escala_gregaria,136,-15.787041,-47.879112,0,2024-06,© 2026 Google,False,HwEG57ScxGLLkeUijopOVg,A,0,escala_gregaria_136_A.jpg
+escala_gregaria,136,-15.787041,-47.879112,0,2024-06,© 2026 Google,False,HwEG57ScxGLLkeUijopOVg,B,180,escala_gregaria_136_B.jpg
+escala_gregaria,137,-15.799283,-47.887629,0,2023-06,© Google,False,,A,0,escala_gregaria_137_A.jpg
+escala_gregaria,137,-15.799283,-47.887629,0,2023-06,© Google,False,,B,180,escala_gregaria_137_B.jpg
+escala_gregaria,138,-15.789345,-47.88247,90,2026-06,© Google,False,,A,90,escala_gregaria_138_A.jpg
+escala_gregaria,138,-15.789345,-47.88247,90,2026-06,© Google,False,,B,270,escala_gregaria_138_B.jpg
+escala_gregaria,139,-15.796165,-47.893858,90,2023-06,© Google,False,,A,90,escala_gregaria_139_A.jpg
+escala_gregaria,139,-15.796165,-47.893858,90,2023-06,© Google,False,,B,270,escala_gregaria_139_B.jpg
+escala_gregaria,140,-15.788801,-47.891056,0,2020-03,© Google,False,,A,0,escala_gregaria_140_A.jpg
+escala_gregaria,140,-15.788801,-47.891056,0,2020-03,© Google,False,,B,180,escala_gregaria_140_B.jpg
+escala_gregaria,141,-15.795419,-47.885467,135,2020-03,© 2026 Google,False,XoQGG6cCFt-uJPJcOXIbdg,A,135,escala_gregaria_141_A.jpg
+escala_gregaria,141,-15.795419,-47.885467,135,2020-03,© 2026 Google,False,XoQGG6cCFt-uJPJcOXIbdg,B,315,escala_gregaria_141_B.jpg
+escala_gregaria,142,-15.797948,-47.883125,0,2023-06,© Google,False,,A,0,escala_gregaria_142_A.jpg
+escala_gregaria,142,-15.797948,-47.883125,0,2023-06,© Google,False,,B,180,escala_gregaria_142_B.jpg
+escala_gregaria,143,-15.800077,-47.882784,0,2019-06,© Google,False,,A,0,escala_gregaria_143_A.jpg
+escala_gregaria,143,-15.800077,-47.882784,0,2019-06,© Google,False,,B,180,escala_gregaria_143_B.jpg
+escala_gregaria,144,-15.799056,-47.88704,0,2023-06,© Google,False,,A,0,escala_gregaria_144_A.jpg
+escala_gregaria,144,-15.799056,-47.88704,0,2023-06,© Google,False,,B,180,escala_gregaria_144_B.jpg
+escala_gregaria,145,-15.792707,-47.894889,0,2020-02,© Google,False,,A,0,escala_gregaria_145_A.jpg
+escala_gregaria,145,-15.792707,-47.894889,0,2020-02,© Google,False,,B,180,escala_gregaria_145_B.jpg
+escala_gregaria,146,-15.789585,-47.888936,45,2026-07,© Google,False,,A,45,escala_gregaria_146_A.jpg
+escala_gregaria,146,-15.789585,-47.888936,45,2026-07,© Google,False,,B,225,escala_gregaria_146_B.jpg
+escala_gregaria,147,-15.796789,-47.88343,135,2025-12,© Google,False,,A,135,escala_gregaria_147_A.jpg
+escala_gregaria,147,-15.796789,-47.88343,135,2025-12,© Google,False,,B,315,escala_gregaria_147_B.jpg
+escala_gregaria,148,-15.80551,-47.888035,90,2024-05,© Google,False,,A,90,escala_gregaria_148_A.jpg
+escala_gregaria,148,-15.80551,-47.888035,90,2024-05,© Google,False,,B,270,escala_gregaria_148_B.jpg
+escala_gregaria,149,-15.789251,-47.879633,90,2020-03,© Google,False,,A,90,escala_gregaria_149_A.jpg
+escala_gregaria,149,-15.789251,-47.879633,90,2020-03,© Google,False,,B,270,escala_gregaria_149_B.jpg
+escala_gregaria,150,-15.799284,-47.88794,0,2023-06,© Google,False,,A,0,escala_gregaria_150_A.jpg
+escala_gregaria,150,-15.799284,-47.88794,0,2023-06,© Google,False,,B,180,escala_gregaria_150_B.jpg
+eixo_monumental,1,-15.800791,-47.863785,18,2025-01,© 2026 Google,False,cNCSp3mxh5CSdzHZsicjpQ,A,18,eixo_monumental_01_A.jpg
+eixo_monumental,1,-15.800791,-47.863785,18,2025-01,© 2026 Google,False,cNCSp3mxh5CSdzHZsicjpQ,B,198,eixo_monumental_01_B.jpg
+eixo_monumental,2,-15.800852,-47.864108,18,2025-01,© 2026 Google,False,6wwqPX0EK8BFZn5s1vBXRw,A,18,eixo_monumental_02_A.jpg
+eixo_monumental,2,-15.800852,-47.864108,18,2025-01,© 2026 Google,False,6wwqPX0EK8BFZn5s1vBXRw,B,198,eixo_monumental_02_B.jpg
+eixo_monumental,3,-15.800655,-47.864723,18,2025-01,© 2026 Google,False,PN7IjrAGKJ9tewZhXw377A,A,18,eixo_monumental_03_A.jpg
+eixo_monumental,3,-15.800655,-47.864723,18,2025-01,© 2026 Google,False,PN7IjrAGKJ9tewZhXw377A,B,198,eixo_monumental_03_B.jpg
+eixo_monumental,4,-15.800397,-47.864935,18,2025-01,© 2026 Google,False,5imfKBi9VrIXzB5fdeiwGA,A,18,eixo_monumental_04_A.jpg
+eixo_monumental,4,-15.800397,-47.864935,18,2025-01,© 2026 Google,False,5imfKBi9VrIXzB5fdeiwGA,B,198,eixo_monumental_04_B.jpg
+eixo_monumental,5,-15.800218,-47.865627,18,2025-01,© 2026 Google,False,DC-X5ByYVML8XEuu1dTQvw,A,18,eixo_monumental_05_A.jpg
+eixo_monumental,5,-15.800218,-47.865627,18,2025-01,© 2026 Google,False,DC-X5ByYVML8XEuu1dTQvw,B,198,eixo_monumental_05_B.jpg
+eixo_monumental,6,-15.800129,-47.866077,18,2025-01,© 2026 Google,False,9Q5GN3PsUDy-FZcIrCcvtA,A,18,eixo_monumental_06_A.jpg
+eixo_monumental,6,-15.800129,-47.866077,18,2025-01,© 2026 Google,False,9Q5GN3PsUDy-FZcIrCcvtA,B,198,eixo_monumental_06_B.jpg
+eixo_monumental,7,-15.800172,-47.866322,18,2025-01,© 2026 Google,False,2id3iPnSIG1984GQ1FA3HQ,A,18,eixo_monumental_07_A.jpg
+eixo_monumental,7,-15.800172,-47.866322,18,2025-01,© 2026 Google,False,2id3iPnSIG1984GQ1FA3HQ,B,198,eixo_monumental_07_B.jpg
+eixo_monumental,8,-15.799972,-47.866788,18,2025-01,© 2026 Google,False,as0gdTERcWEeQZ7MWFm5ow,A,18,eixo_monumental_08_A.jpg
+eixo_monumental,8,-15.799972,-47.866788,18,2025-01,© 2026 Google,False,as0gdTERcWEeQZ7MWFm5ow,B,198,eixo_monumental_08_B.jpg
+eixo_monumental,9,-15.799896,-47.867214,18,2025-01,© 2026 Google,False,7M3rpLV2l6yG5n0aHp3BmQ,A,18,eixo_monumental_09_A.jpg
+eixo_monumental,9,-15.799896,-47.867214,18,2025-01,© 2026 Google,False,7M3rpLV2l6yG5n0aHp3BmQ,B,198,eixo_monumental_09_B.jpg
+eixo_monumental,10,-15.799594,-47.867656,18,2025-01,© 2026 Google,False,8vfOn1bqG5W2psme0eqWVA,A,18,eixo_monumental_10_A.jpg
+eixo_monumental,10,-15.799594,-47.867656,18,2025-01,© 2026 Google,False,8vfOn1bqG5W2psme0eqWVA,B,198,eixo_monumental_10_B.jpg
+eixo_monumental,11,-15.799447,-47.867864,17,2025-01,© 2026 Google,False,xjxorybAq4oNr9uTGR9d7A,A,17,eixo_monumental_11_A.jpg
+eixo_monumental,11,-15.799447,-47.867864,17,2025-01,© 2026 Google,False,xjxorybAq4oNr9uTGR9d7A,B,197,eixo_monumental_11_B.jpg
+eixo_monumental,12,-15.799565,-47.868043,17,2025-01,© 2026 Google,False,eQpyhvN7HcBny2wya1CSCA,A,17,eixo_monumental_12_A.jpg
+eixo_monumental,12,-15.799565,-47.868043,17,2025-01,© 2026 Google,False,eQpyhvN7HcBny2wya1CSCA,B,197,eixo_monumental_12_B.jpg
+eixo_monumental,13,-15.799336,-47.868762,17,2025-01,© 2026 Google,False,dl0StMHNmBajoH6OLkLppg,A,17,eixo_monumental_13_A.jpg
+eixo_monumental,13,-15.799336,-47.868762,17,2025-01,© 2026 Google,False,dl0StMHNmBajoH6OLkLppg,B,197,eixo_monumental_13_B.jpg
+eixo_monumental,14,-15.799092,-47.869026,17,2025-01,© 2026 Google,False,fZBjf7TMhbDVuOGVTrjnHA,A,17,eixo_monumental_14_A.jpg
+eixo_monumental,14,-15.799092,-47.869026,17,2025-01,© 2026 Google,False,fZBjf7TMhbDVuOGVTrjnHA,B,197,eixo_monumental_14_B.jpg
+eixo_monumental,15,-15.799202,-47.869587,17,2024-06,© 2026 Google,False,ib8_PpCujrUleQEQeSKuqQ,A,17,eixo_monumental_15_A.jpg
+eixo_monumental,15,-15.799202,-47.869587,17,2024-06,© 2026 Google,False,ib8_PpCujrUleQEQeSKuqQ,B,197,eixo_monumental_15_B.jpg
+eixo_monumental,16,-15.798967,-47.8696,17,2025-01,© 2026 Google,False,ZLYQKlL5P3tunMTcRAVdlw,A,17,eixo_monumental_16_A.jpg
+eixo_monumental,16,-15.798967,-47.8696,17,2025-01,© 2026 Google,False,ZLYQKlL5P3tunMTcRAVdlw,B,197,eixo_monumental_16_B.jpg
+eixo_monumental,17,-15.798764,-47.870289,17,2025-01,© 2026 Google,False,I2gFhW2qz1n_GAcZRiVYrA,A,17,eixo_monumental_17_A.jpg
+eixo_monumental,17,-15.798764,-47.870289,17,2025-01,© 2026 Google,False,I2gFhW2qz1n_GAcZRiVYrA,B,197,eixo_monumental_17_B.jpg
+eixo_monumental,18,-15.79858,-47.870497,17,2025-01,© 2026 Google,False,NvV6DU_lL7GMYaeIyG5fzw,A,17,eixo_monumental_18_A.jpg
+eixo_monumental,18,-15.79858,-47.870497,17,2025-01,© 2026 Google,False,NvV6DU_lL7GMYaeIyG5fzw,B,197,eixo_monumental_18_B.jpg
+eixo_monumental,19,-15.798425,-47.871244,17,2025-01,© 2026 Google,False,NCOPgWc4QDVthkW-DnHGfg,A,17,eixo_monumental_19_A.jpg
+eixo_monumental,19,-15.798425,-47.871244,17,2025-01,© 2026 Google,False,NCOPgWc4QDVthkW-DnHGfg,B,197,eixo_monumental_19_B.jpg
+eixo_monumental,20,-15.79842,-47.871435,17,2025-01,© 2026 Google,False,2TfnERL9PeyA3nfOoK7hAQ,A,17,eixo_monumental_20_A.jpg
+eixo_monumental,20,-15.79842,-47.871435,17,2025-01,© 2026 Google,False,2TfnERL9PeyA3nfOoK7hAQ,B,197,eixo_monumental_20_B.jpg
+eixo_monumental,21,-15.798487,-47.871873,17,2025-01,© 2026 Google,False,3LNnH9k3WtbIiIyh3FMbUg,A,17,eixo_monumental_21_A.jpg
+eixo_monumental,21,-15.798487,-47.871873,17,2025-01,© 2026 Google,False,3LNnH9k3WtbIiIyh3FMbUg,B,197,eixo_monumental_21_B.jpg
+eixo_monumental,22,-15.798234,-47.872465,17,2025-01,© 2026 Google,False,U1J81A8YDo30QvADddGrfg,A,17,eixo_monumental_22_A.jpg
+eixo_monumental,22,-15.798234,-47.872465,17,2025-01,© 2026 Google,False,U1J81A8YDo30QvADddGrfg,B,197,eixo_monumental_22_B.jpg
+eixo_monumental,23,-15.798225,-47.872512,17,2025-01,© 2026 Google,False,hwjbajASSyhI5yHg-3mupQ,A,17,eixo_monumental_23_A.jpg
+eixo_monumental,23,-15.798225,-47.872512,17,2025-01,© 2026 Google,False,hwjbajASSyhI5yHg-3mupQ,B,197,eixo_monumental_23_B.jpg
+eixo_monumental,24,-15.798067,-47.872947,17,2024-06,© 2026 Google,False,lPVwvsk0OcrpEQ9d8UAQzg,A,17,eixo_monumental_24_A.jpg
+eixo_monumental,24,-15.798067,-47.872947,17,2024-06,© 2026 Google,False,lPVwvsk0OcrpEQ9d8UAQzg,B,197,eixo_monumental_24_B.jpg
+eixo_monumental,25,-15.797911,-47.87353,17,2025-01,© 2026 Google,False,AvzbytHo6hhmt24d6dCEMA,A,17,eixo_monumental_25_A.jpg
+eixo_monumental,25,-15.797911,-47.87353,17,2025-01,© 2026 Google,False,AvzbytHo6hhmt24d6dCEMA,B,197,eixo_monumental_25_B.jpg
+eixo_monumental,26,-15.797839,-47.873866,17,2022-03,© 2026 Google,False,Oo78Nigsuh-aN5vgJML6Yg,A,17,eixo_monumental_26_A.jpg
+eixo_monumental,26,-15.797839,-47.873866,17,2022-03,© 2026 Google,False,Oo78Nigsuh-aN5vgJML6Yg,B,197,eixo_monumental_26_B.jpg
+eixo_monumental,27,-15.797736,-47.873951,17,2025-01,© 2026 Google,False,zLk8i4i4gloezBicy3jM6g,A,17,eixo_monumental_27_A.jpg
+eixo_monumental,27,-15.797736,-47.873951,17,2025-01,© 2026 Google,False,zLk8i4i4gloezBicy3jM6g,B,197,eixo_monumental_27_B.jpg
+eixo_monumental,28,-15.797629,-47.874321,17,2025-01,© 2026 Google,False,EncijtPS-C3Ie1PTpggI1w,A,17,eixo_monumental_28_A.jpg
+eixo_monumental,28,-15.797629,-47.874321,17,2025-01,© 2026 Google,False,EncijtPS-C3Ie1PTpggI1w,B,197,eixo_monumental_28_B.jpg
+eixo_monumental,29,-15.797361,-47.874901,17,2025-01,© 2026 Google,False,oC4MICH9u0q6uI_aCxPItA,A,17,eixo_monumental_29_A.jpg
+eixo_monumental,29,-15.797361,-47.874901,17,2025-01,© 2026 Google,False,oC4MICH9u0q6uI_aCxPItA,B,197,eixo_monumental_29_B.jpg
+eixo_monumental,30,-15.79716,-47.875297,17,2021-07,© 2026 Google,False,Q9Z6KZ7gw9j-KC1QhMs2Yg,A,17,eixo_monumental_30_A.jpg
+eixo_monumental,30,-15.79716,-47.875297,17,2021-07,© 2026 Google,False,Q9Z6KZ7gw9j-KC1QhMs2Yg,B,197,eixo_monumental_30_B.jpg
+eixo_monumental,31,-15.797148,-47.875981,18,2024-06,© 2026 Google,False,VMtdbIXteyK3UfXHnRzxiw,A,18,eixo_monumental_31_A.jpg
+eixo_monumental,31,-15.797148,-47.875981,18,2024-06,© 2026 Google,False,VMtdbIXteyK3UfXHnRzxiw,B,198,eixo_monumental_31_B.jpg
+eixo_monumental,32,-15.797022,-47.876185,18,2025-01,© 2026 Google,False,U5uUewJ03CtjZl-S1ElSYA,A,18,eixo_monumental_32_A.jpg
+eixo_monumental,32,-15.797022,-47.876185,18,2025-01,© 2026 Google,False,U5uUewJ03CtjZl-S1ElSYA,B,198,eixo_monumental_32_B.jpg
+eixo_monumental,33,-15.796842,-47.877017,18,2026-08,© 2026 Google,False,0zTt8rt33FdRbGp2nXBxDg,A,18,eixo_monumental_33_A.jpg
+eixo_monumental,33,-15.796842,-47.877017,18,2026-08,© 2026 Google,False,0zTt8rt33FdRbGp2nXBxDg,B,198,eixo_monumental_33_B.jpg
+eixo_monumental,34,-15.796857,-47.8767,18,2026-08,© 2026 Google,False,LoNZqIpuiRnAI1yPKO_nCQ,A,18,eixo_monumental_34_A.jpg
+eixo_monumental,34,-15.796857,-47.8767,18,2026-08,© 2026 Google,False,LoNZqIpuiRnAI1yPKO_nCQ,B,198,eixo_monumental_34_B.jpg
+eixo_monumental,35,-15.796877,-47.876761,18,2026-08,© 2026 Google,False,2mL1J9AeUICZr42ZxYJVdQ,A,18,eixo_monumental_35_A.jpg
+eixo_monumental,35,-15.796877,-47.876761,18,2026-08,© 2026 Google,False,2mL1J9AeUICZr42ZxYJVdQ,B,198,eixo_monumental_35_B.jpg
+eixo_monumental,36,-15.796758,-47.877107,18,2026-08,© 2026 Google,False,-e4tbqy6Pnj-HCOEbSgeBA,A,18,eixo_monumental_36_A.jpg
+eixo_monumental,36,-15.796758,-47.877107,18,2026-08,© 2026 Google,False,-e4tbqy6Pnj-HCOEbSgeBA,B,198,eixo_monumental_36_B.jpg
+eixo_monumental,37,-15.796236,-47.877923,18,2026-07,© 2026 Google,False,3oslnaGLguDqODtjACXH0A,A,18,eixo_monumental_37_A.jpg
+eixo_monumental,37,-15.796236,-47.877923,18,2026-07,© 2026 Google,False,3oslnaGLguDqODtjACXH0A,B,198,eixo_monumental_37_B.jpg
+eixo_monumental,38,-15.796165,-47.87862,18,2026-07,© 2026 Google,False,WUPYk4yXYFJZyg-5fMzhbw,A,18,eixo_monumental_38_A.jpg
+eixo_monumental,38,-15.796165,-47.87862,18,2026-07,© 2026 Google,False,WUPYk4yXYFJZyg-5fMzhbw,B,198,eixo_monumental_38_B.jpg
+eixo_monumental,39,-15.795997,-47.878784,18,2026-07,© 2026 Google,False,pijXR0TakVTDE2bx8iDfmA,A,18,eixo_monumental_39_A.jpg
+eixo_monumental,39,-15.795997,-47.878784,18,2026-07,© 2026 Google,False,pijXR0TakVTDE2bx8iDfmA,B,198,eixo_monumental_39_B.jpg
+eixo_monumental,40,-15.795906,-47.879429,18,2026-07,© 2026 Google,False,cBwXO0gkqYEpL-SIXv2ysw,A,18,eixo_monumental_40_A.jpg
+eixo_monumental,40,-15.795906,-47.879429,18,2026-07,© 2026 Google,False,cBwXO0gkqYEpL-SIXv2ysw,B,198,eixo_monumental_40_B.jpg
+eixo_monumental,41,-15.795849,-47.8796,18,2026-07,© 2026 Google,False,tvv3QjNe2DQ4sM9zh_hzyw,A,18,eixo_monumental_41_A.jpg
+eixo_monumental,41,-15.795849,-47.8796,18,2026-07,© 2026 Google,False,tvv3QjNe2DQ4sM9zh_hzyw,B,198,eixo_monumental_41_B.jpg
+eixo_monumental,42,-15.795738,-47.87993,18,2026-07,© 2026 Google,False,HphqOJMATJvqTgrnjLQypQ,A,18,eixo_monumental_42_A.jpg
+eixo_monumental,42,-15.795738,-47.87993,18,2026-07,© 2026 Google,False,HphqOJMATJvqTgrnjLQypQ,B,198,eixo_monumental_42_B.jpg
+eixo_monumental,43,-15.795644,-47.880564,15,2026-07,© 2026 Google,False,ytiMZ52IjvuIv3KlStiDEw,A,15,eixo_monumental_43_A.jpg
+eixo_monumental,43,-15.795644,-47.880564,15,2026-07,© 2026 Google,False,ytiMZ52IjvuIv3KlStiDEw,B,195,eixo_monumental_43_B.jpg
+eixo_monumental,44,-15.795397,-47.881196,15,2026-07,© 2026 Google,False,v-o9DCbsPG7BNwRHeDWZsw,A,15,eixo_monumental_44_A.jpg
+eixo_monumental,44,-15.795397,-47.881196,15,2026-07,© 2026 Google,False,v-o9DCbsPG7BNwRHeDWZsw,B,195,eixo_monumental_44_B.jpg
+eixo_monumental,45,-15.795452,-47.881543,15,2021-08,© 2026 Google,False,9R92cgyldRkonEJcQ8NOtg,A,15,eixo_monumental_45_A.jpg
+eixo_monumental,45,-15.795452,-47.881543,15,2021-08,© 2026 Google,False,9R92cgyldRkonEJcQ8NOtg,B,195,eixo_monumental_45_B.jpg
+eixo_monumental,46,-15.795309,-47.881562,15,2026-07,© 2026 Google,False,iVtAI_9qaBQxNLXIVatI5g,A,15,eixo_monumental_46_A.jpg
+eixo_monumental,46,-15.795309,-47.881562,15,2026-07,© 2026 Google,False,iVtAI_9qaBQxNLXIVatI5g,B,195,eixo_monumental_46_B.jpg
+eixo_monumental,47,-15.795101,-47.88218,15,2026-07,© 2026 Google,False,ZuZvnm0FKmP2hv7FYZExIw,A,15,eixo_monumental_47_A.jpg
+eixo_monumental,47,-15.795101,-47.88218,15,2026-07,© 2026 Google,False,ZuZvnm0FKmP2hv7FYZExIw,B,195,eixo_monumental_47_B.jpg
+eixo_monumental,48,-15.795128,-47.882505,15,2024-06,© 2026 Google,False,VQ6O0xPOftivhODMKuwXXw,A,15,eixo_monumental_48_A.jpg
+eixo_monumental,48,-15.795128,-47.882505,15,2024-06,© 2026 Google,False,VQ6O0xPOftivhODMKuwXXw,B,195,eixo_monumental_48_B.jpg
+eixo_monumental,49,-15.794903,-47.882654,15,2023-06,© 2026 Google,False,ITgyJIk8DTVHA4hE4Q-iiw,A,15,eixo_monumental_49_A.jpg
+eixo_monumental,49,-15.794903,-47.882654,15,2023-06,© 2026 Google,False,ITgyJIk8DTVHA4hE4Q-iiw,B,195,eixo_monumental_49_B.jpg
+eixo_monumental,50,-15.794934,-47.883363,15,2023-07,© 2026 Google,False,cPPC8iz9ybZtJ6wjQja6sw,A,15,eixo_monumental_50_A.jpg
+eixo_monumental,50,-15.794934,-47.883363,15,2023-07,© 2026 Google,False,cPPC8iz9ybZtJ6wjQja6sw,B,195,eixo_monumental_50_B.jpg
+eixo_monumental,51,-15.794696,-47.883703,15,2026-07,© 2026 Google,False,ljaRoSKk7kF7UiaChyXoqw,A,15,eixo_monumental_51_A.jpg
+eixo_monumental,51,-15.794696,-47.883703,15,2026-07,© 2026 Google,False,ljaRoSKk7kF7UiaChyXoqw,B,195,eixo_monumental_51_B.jpg
+eixo_monumental,52,-15.794548,-47.883876,15,2026-07,© 2026 Google,False,PYUbYOxFKtYsha0MNje4NA,A,15,eixo_monumental_52_A.jpg
+eixo_monumental,52,-15.794548,-47.883876,15,2026-07,© 2026 Google,False,PYUbYOxFKtYsha0MNje4NA,B,195,eixo_monumental_52_B.jpg
+eixo_monumental,53,-15.794378,-47.884669,16,2026-07,© 2026 Google,False,O0lUUjEzNii6aEh3zCuKpA,A,16,eixo_monumental_53_A.jpg
+eixo_monumental,53,-15.794378,-47.884669,16,2026-07,© 2026 Google,False,O0lUUjEzNii6aEh3zCuKpA,B,196,eixo_monumental_53_B.jpg
+eixo_monumental,54,-15.794336,-47.88459,16,2026-07,© 2026 Google,False,kW2hgQq2aV6Qs_henEsFaw,A,16,eixo_monumental_54_A.jpg
+eixo_monumental,54,-15.794336,-47.88459,16,2026-07,© 2026 Google,False,kW2hgQq2aV6Qs_henEsFaw,B,196,eixo_monumental_54_B.jpg
+eixo_monumental,55,-15.794171,-47.885308,16,2026-07,© 2026 Google,False,11jbpcSQZJ9iWpOVkr7ZYg,A,16,eixo_monumental_55_A.jpg
+eixo_monumental,55,-15.794171,-47.885308,16,2026-07,© 2026 Google,False,11jbpcSQZJ9iWpOVkr7ZYg,B,196,eixo_monumental_55_B.jpg
+eixo_monumental,56,-15.794187,-47.885492,16,2026-07,© 2026 Google,False,J9NACbyT10dgksCVsxbfbg,A,16,eixo_monumental_56_A.jpg
+eixo_monumental,56,-15.794187,-47.885492,16,2026-07,© 2026 Google,False,J9NACbyT10dgksCVsxbfbg,B,196,eixo_monumental_56_B.jpg
+eixo_monumental,57,-15.793957,-47.886089,16,2024-05,© 2026 Google,False,zBa76RIF5BLwTz33Pd2CGQ,A,16,eixo_monumental_57_A.jpg
+eixo_monumental,57,-15.793957,-47.886089,16,2024-05,© 2026 Google,False,zBa76RIF5BLwTz33Pd2CGQ,B,196,eixo_monumental_57_B.jpg
+eixo_monumental,58,-15.793916,-47.886162,16,2026-07,© 2026 Google,False,jEvxc6t-c8DSaoucqFaOEA,A,16,eixo_monumental_58_A.jpg
+eixo_monumental,58,-15.793916,-47.886162,16,2026-07,© 2026 Google,False,jEvxc6t-c8DSaoucqFaOEA,B,196,eixo_monumental_58_B.jpg
+eixo_monumental,59,-15.793809,-47.886724,16,2026-07,© 2026 Google,False,cxWIU6ocJXGWisfEmzFhGg,A,16,eixo_monumental_59_A.jpg
+eixo_monumental,59,-15.793809,-47.886724,16,2026-07,© 2026 Google,False,cxWIU6ocJXGWisfEmzFhGg,B,196,eixo_monumental_59_B.jpg
+eixo_monumental,60,-15.793696,-47.887223,16,2026-07,© 2026 Google,False,PcmQnUkC842Lk8hKkkPIjA,A,16,eixo_monumental_60_A.jpg
+eixo_monumental,60,-15.793696,-47.887223,16,2026-07,© 2026 Google,False,PcmQnUkC842Lk8hKkkPIjA,B,196,eixo_monumental_60_B.jpg
+eixo_monumental,61,-15.793483,-47.88783,14,2026-07,© 2026 Google,False,nvClGc9Jy5MRMIp7DAvrgA,A,14,eixo_monumental_61_A.jpg
+eixo_monumental,61,-15.793483,-47.88783,14,2026-07,© 2026 Google,False,nvClGc9Jy5MRMIp7DAvrgA,B,194,eixo_monumental_61_B.jpg
+eixo_monumental,62,-15.793422,-47.888148,14,2025-01,© 2026 Google,False,lA9I_PIQO8OcSEqdgu8beg,A,14,eixo_monumental_62_A.jpg
+eixo_monumental,62,-15.793422,-47.888148,14,2025-01,© 2026 Google,False,lA9I_PIQO8OcSEqdgu8beg,B,194,eixo_monumental_62_B.jpg
+eixo_monumental,63,-15.793442,-47.888758,14,2026-08,© 2026 Google,False,-jjP1wZj6ltx7OC508_g1g,A,14,eixo_monumental_63_A.jpg
+eixo_monumental,63,-15.793442,-47.888758,14,2026-08,© 2026 Google,False,-jjP1wZj6ltx7OC508_g1g,B,194,eixo_monumental_63_B.jpg
+eixo_monumental,64,-15.793315,-47.888868,14,2025-01,© 2026 Google,False,caw4CbFnJmx8VcW-jRmpIg,A,14,eixo_monumental_64_A.jpg
+eixo_monumental,64,-15.793315,-47.888868,14,2025-01,© 2026 Google,False,caw4CbFnJmx8VcW-jRmpIg,B,194,eixo_monumental_64_B.jpg
+eixo_monumental,65,-15.793195,-47.88932,14,2025-01,© 2026 Google,False,CqADTLfTgKR1hwcmtN4jGQ,A,14,eixo_monumental_65_A.jpg
+eixo_monumental,65,-15.793195,-47.88932,14,2025-01,© 2026 Google,False,CqADTLfTgKR1hwcmtN4jGQ,B,194,eixo_monumental_65_B.jpg
+eixo_monumental,66,-15.793072,-47.889753,14,2025-01,© 2026 Google,False,LHJb_hKuy4evf3uhJ50Ncw,A,14,eixo_monumental_66_A.jpg
+eixo_monumental,66,-15.793072,-47.889753,14,2025-01,© 2026 Google,False,LHJb_hKuy4evf3uhJ50Ncw,B,194,eixo_monumental_66_B.jpg
+eixo_monumental,67,-15.79304,-47.889894,14,2025-01,© 2026 Google,False,5un6rBE4eWuaQbR_XOTLdw,A,14,eixo_monumental_67_A.jpg
+eixo_monumental,67,-15.79304,-47.889894,14,2025-01,© 2026 Google,False,5un6rBE4eWuaQbR_XOTLdw,B,194,eixo_monumental_67_B.jpg
+eixo_monumental,68,-15.792858,-47.890274,14,2025-01,© 2026 Google,False,CovECc5FV2Cz5U56Tg_MSQ,A,14,eixo_monumental_68_A.jpg
+eixo_monumental,68,-15.792858,-47.890274,14,2025-01,© 2026 Google,False,CovECc5FV2Cz5U56Tg_MSQ,B,194,eixo_monumental_68_B.jpg
+eixo_monumental,69,-15.792717,-47.890728,14,2025-01,© 2026 Google,False,gHw88TFSxQLORn6fIGJivw,A,14,eixo_monumental_69_A.jpg
+eixo_monumental,69,-15.792717,-47.890728,14,2025-01,© 2026 Google,False,gHw88TFSxQLORn6fIGJivw,B,194,eixo_monumental_69_B.jpg
+eixo_monumental,70,-15.792658,-47.891432,15,2025-01,© 2026 Google,False,DATwJaz9N9tueseNm8z9Qw,A,15,eixo_monumental_70_A.jpg
+eixo_monumental,70,-15.792658,-47.891432,15,2025-01,© 2026 Google,False,DATwJaz9N9tueseNm8z9Qw,B,195,eixo_monumental_70_B.jpg
+eixo_monumental,71,-15.792611,-47.891536,15,2025-01,© 2026 Google,False,8rlUFuKi6OGEOIbWWLDLTw,A,15,eixo_monumental_71_A.jpg
+eixo_monumental,71,-15.792611,-47.891536,15,2025-01,© 2026 Google,False,8rlUFuKi6OGEOIbWWLDLTw,B,195,eixo_monumental_71_B.jpg
+eixo_monumental,72,-15.792402,-47.891908,15,2025-01,© 2026 Google,False,JsxMFbthllx1Whgrcj7rbw,A,15,eixo_monumental_72_A.jpg
+eixo_monumental,72,-15.792402,-47.891908,15,2025-01,© 2026 Google,False,JsxMFbthllx1Whgrcj7rbw,B,195,eixo_monumental_72_B.jpg
+eixo_monumental,73,-15.792332,-47.892588,15,2025-01,© 2026 Google,False,6A6DuDXxIXb_0XAelqTN7A,A,15,eixo_monumental_73_A.jpg
+eixo_monumental,73,-15.792332,-47.892588,15,2025-01,© 2026 Google,False,6A6DuDXxIXb_0XAelqTN7A,B,195,eixo_monumental_73_B.jpg
+eixo_monumental,74,-15.7922,-47.892922,15,2026-07,© 2026 Google,False,-r5SsFMJVLTa7lNgCQfjfQ,A,15,eixo_monumental_74_A.jpg
+eixo_monumental,74,-15.7922,-47.892922,15,2026-07,© 2026 Google,False,-r5SsFMJVLTa7lNgCQfjfQ,B,195,eixo_monumental_74_B.jpg
+eixo_monumental,75,-15.792165,-47.893259,15,2026-07,© 2026 Google,False,D8lOVcKtFu4EvV59OZ02qA,A,15,eixo_monumental_75_A.jpg
+eixo_monumental,75,-15.792165,-47.893259,15,2026-07,© 2026 Google,False,D8lOVcKtFu4EvV59OZ02qA,B,195,eixo_monumental_75_B.jpg
+eixo_monumental,76,-15.799244,-47.862259,17,2025-01,© 2026 Google,False,asTPYa0ibx1aEAUtJ7iFOw,A,17,eixo_monumental_76_A.jpg
+eixo_monumental,76,-15.799244,-47.862259,17,2025-01,© 2026 Google,False,asTPYa0ibx1aEAUtJ7iFOw,B,197,eixo_monumental_76_B.jpg
+eixo_monumental,77,-15.799044,-47.862372,17,2025-01,© 2026 Google,False,SiKHEeZvL_h1ZOxDLEWBxA,A,17,eixo_monumental_77_A.jpg
+eixo_monumental,77,-15.799044,-47.862372,17,2025-01,© 2026 Google,False,SiKHEeZvL_h1ZOxDLEWBxA,B,197,eixo_monumental_77_B.jpg
+eixo_monumental,78,-15.799169,-47.862887,17,2024-12,© 2026 Google,False,zYbuHjbmbbEKxruDmoLCiA,A,17,eixo_monumental_78_A.jpg
+eixo_monumental,78,-15.799169,-47.862887,17,2024-12,© 2026 Google,False,zYbuHjbmbbEKxruDmoLCiA,B,197,eixo_monumental_78_B.jpg
+eixo_monumental,79,-15.798971,-47.863216,17,2024-12,© 2026 Google,False,jnxVnc3jAsCTVW4jYBOEyw,A,17,eixo_monumental_79_A.jpg
+eixo_monumental,79,-15.798971,-47.863216,17,2024-12,© 2026 Google,False,jnxVnc3jAsCTVW4jYBOEyw,B,197,eixo_monumental_79_B.jpg
+eixo_monumental,80,-15.798888,-47.863521,17,2024-12,© 2026 Google,False,qoccysXzxDpl60Ukf-2OiA,A,17,eixo_monumental_80_A.jpg
+eixo_monumental,80,-15.798888,-47.863521,17,2024-12,© 2026 Google,False,qoccysXzxDpl60Ukf-2OiA,B,197,eixo_monumental_80_B.jpg
+eixo_monumental,81,-15.798524,-47.864074,17,2024-12,© 2026 Google,False,AC4F_ZU7388BOBXahvqVbw,A,17,eixo_monumental_81_A.jpg
+eixo_monumental,81,-15.798524,-47.864074,17,2024-12,© 2026 Google,False,AC4F_ZU7388BOBXahvqVbw,B,197,eixo_monumental_81_B.jpg
+eixo_monumental,82,-15.798377,-47.864538,17,2024-12,© 2026 Google,False,SUEURjFnKWhfpfZ9pEhbMw,A,17,eixo_monumental_82_A.jpg
+eixo_monumental,82,-15.798377,-47.864538,17,2024-12,© 2026 Google,False,SUEURjFnKWhfpfZ9pEhbMw,B,197,eixo_monumental_82_B.jpg
+eixo_monumental,83,-15.798244,-47.864911,17,2024-12,© 2026 Google,False,WgVnitwYsOQPzlCvfNK4gQ,A,17,eixo_monumental_83_A.jpg
+eixo_monumental,83,-15.798244,-47.864911,17,2024-12,© 2026 Google,False,WgVnitwYsOQPzlCvfNK4gQ,B,197,eixo_monumental_83_B.jpg
+eixo_monumental,84,-15.798327,-47.865476,17,2024-12,© 2026 Google,False,oPdADDVxh6oQd84DBJvegw,A,17,eixo_monumental_84_A.jpg
+eixo_monumental,84,-15.798327,-47.865476,17,2024-12,© 2026 Google,False,oPdADDVxh6oQd84DBJvegw,B,197,eixo_monumental_84_B.jpg
+eixo_monumental,85,-15.798279,-47.865779,17,2024-12,© 2026 Google,False,jZr4NoVvdSUbMJhGiaDuqQ,A,17,eixo_monumental_85_A.jpg
+eixo_monumental,85,-15.798279,-47.865779,17,2024-12,© 2026 Google,False,jZr4NoVvdSUbMJhGiaDuqQ,B,197,eixo_monumental_85_B.jpg
+eixo_monumental,86,-15.79801,-47.866334,17,2024-12,© 2026 Google,False,0rbC9dZzELW3xPhOH0TPww,A,17,eixo_monumental_86_A.jpg
+eixo_monumental,86,-15.79801,-47.866334,17,2024-12,© 2026 Google,False,0rbC9dZzELW3xPhOH0TPww,B,197,eixo_monumental_86_B.jpg
+eixo_monumental,87,-15.797993,-47.866517,17,2024-06,© 2026 Google,False,e-T7mA0_Vq7_qXSqBI-E7Q,A,17,eixo_monumental_87_A.jpg
+eixo_monumental,87,-15.797993,-47.866517,17,2024-06,© 2026 Google,False,e-T7mA0_Vq7_qXSqBI-E7Q,B,197,eixo_monumental_87_B.jpg
+eixo_monumental,88,-15.797842,-47.866762,17,2024-12,© 2026 Google,False,_gxS_abGgpHQ9jTvEXccGg,A,17,eixo_monumental_88_A.jpg
+eixo_monumental,88,-15.797842,-47.866762,17,2024-12,© 2026 Google,False,_gxS_abGgpHQ9jTvEXccGg,B,197,eixo_monumental_88_B.jpg
+eixo_monumental,89,-15.797641,-47.867296,17,2024-12,© 2026 Google,False,mBdiZgLhtsSUcYObse1gWg,A,17,eixo_monumental_89_A.jpg
+eixo_monumental,89,-15.797641,-47.867296,17,2024-12,© 2026 Google,False,mBdiZgLhtsSUcYObse1gWg,B,197,eixo_monumental_89_B.jpg
+eixo_monumental,90,-15.797546,-47.867262,17,2024-06,© 2026 Google,False,y7xy4mYlxLjnibCTD4uRSA,A,17,eixo_monumental_90_A.jpg
+eixo_monumental,90,-15.797546,-47.867262,17,2024-06,© 2026 Google,False,y7xy4mYlxLjnibCTD4uRSA,B,197,eixo_monumental_90_B.jpg
+eixo_monumental,91,-15.797633,-47.867616,17,2024-12,© 2026 Google,False,iMMD5iQu4XkQ-gjItH8wmg,A,17,eixo_monumental_91_A.jpg
+eixo_monumental,91,-15.797633,-47.867616,17,2024-12,© 2026 Google,False,iMMD5iQu4XkQ-gjItH8wmg,B,197,eixo_monumental_91_B.jpg
+eixo_monumental,92,-15.797058,-47.868959,17,2024-06,© 2026 Google,False,FXafsCzeLK4sSjh9sTJ0tw,A,17,eixo_monumental_92_A.jpg
+eixo_monumental,92,-15.797058,-47.868959,17,2024-06,© 2026 Google,False,FXafsCzeLK4sSjh9sTJ0tw,B,197,eixo_monumental_92_B.jpg
+eixo_monumental,93,-15.796962,-47.869062,17,2024-12,© 2026 Google,False,Mz9c9vtdVrVrX7K_8Fak7w,A,17,eixo_monumental_93_A.jpg
+eixo_monumental,93,-15.796962,-47.869062,17,2024-12,© 2026 Google,False,Mz9c9vtdVrVrX7K_8Fak7w,B,197,eixo_monumental_93_B.jpg
+eixo_monumental,94,-15.796823,-47.8696,17,2024-12,© 2026 Google,False,bhZaFrDh4_d1Y3IgNP7BVA,A,17,eixo_monumental_94_A.jpg
+eixo_monumental,94,-15.796823,-47.8696,17,2024-12,© 2026 Google,False,bhZaFrDh4_d1Y3IgNP7BVA,B,197,eixo_monumental_94_B.jpg
+eixo_monumental,95,-15.796719,-47.870373,17,2024-12,© 2026 Google,False,2rDObqEa-ZXLPGsAu7g0GQ,A,17,eixo_monumental_95_A.jpg
+eixo_monumental,95,-15.796719,-47.870373,17,2024-12,© 2026 Google,False,2rDObqEa-ZXLPGsAu7g0GQ,B,197,eixo_monumental_95_B.jpg
+eixo_monumental,96,-15.79663,-47.870399,17,2024-12,© 2026 Google,False,OXLxGM3znYch917SdbZ67A,A,17,eixo_monumental_96_A.jpg
+eixo_monumental,96,-15.79663,-47.870399,17,2024-12,© 2026 Google,False,OXLxGM3znYch917SdbZ67A,B,197,eixo_monumental_96_B.jpg
+eixo_monumental,97,-15.796521,-47.870783,17,2024-12,© 2026 Google,False,1-INqnH1RHIcgMbaDPfdQA,A,17,eixo_monumental_97_A.jpg
+eixo_monumental,97,-15.796521,-47.870783,17,2024-12,© 2026 Google,False,1-INqnH1RHIcgMbaDPfdQA,B,197,eixo_monumental_97_B.jpg
+eixo_monumental,98,-15.796454,-47.871151,17,2024-12,© 2026 Google,False,vqkR9fFET9rphvsJvkSTzw,A,17,eixo_monumental_98_A.jpg
+eixo_monumental,98,-15.796454,-47.871151,17,2024-12,© 2026 Google,False,vqkR9fFET9rphvsJvkSTzw,B,197,eixo_monumental_98_B.jpg
+eixo_monumental,99,-15.796351,-47.871225,17,2024-12,© 2026 Google,False,EpvEYJS61hMbt-LjcuI_Eg,A,17,eixo_monumental_99_A.jpg
+eixo_monumental,99,-15.796351,-47.871225,17,2024-12,© 2026 Google,False,EpvEYJS61hMbt-LjcuI_Eg,B,197,eixo_monumental_99_B.jpg
+eixo_monumental,100,-15.796086,-47.872101,17,2024-12,© 2026 Google,False,Xjv0L_iwthCsFouVAxDjSw,A,17,eixo_monumental_100_A.jpg
+eixo_monumental,100,-15.796086,-47.872101,17,2024-12,© 2026 Google,False,Xjv0L_iwthCsFouVAxDjSw,B,197,eixo_monumental_100_B.jpg
+eixo_monumental,101,-15.796227,-47.872028,17,2024-12,© 2026 Google,False,k8Sam5SN4ax72bZtIYP8mw,A,17,eixo_monumental_101_A.jpg
+eixo_monumental,101,-15.796227,-47.872028,17,2024-12,© 2026 Google,False,k8Sam5SN4ax72bZtIYP8mw,B,197,eixo_monumental_101_B.jpg
+eixo_monumental,102,-15.795959,-47.872487,18,2025-01,© 2026 Google,False,OQf_cFr6vZgNn22FlA4xxA,A,18,eixo_monumental_102_A.jpg
+eixo_monumental,102,-15.795959,-47.872487,18,2025-01,© 2026 Google,False,OQf_cFr6vZgNn22FlA4xxA,B,198,eixo_monumental_102_B.jpg
+eixo_monumental,103,-15.795753,-47.873117,18,2025-01,© 2026 Google,False,Uuh7sPGIsqV6TCcrGf9qTw,A,18,eixo_monumental_103_A.jpg
+eixo_monumental,103,-15.795753,-47.873117,18,2025-01,© 2026 Google,False,Uuh7sPGIsqV6TCcrGf9qTw,B,198,eixo_monumental_103_B.jpg
+eixo_monumental,104,-15.795897,-47.872978,18,2025-01,© 2026 Google,False,mptyqMxVytKO7lgO_kZgug,A,18,eixo_monumental_104_A.jpg
+eixo_monumental,104,-15.795897,-47.872978,18,2025-01,© 2026 Google,False,mptyqMxVytKO7lgO_kZgug,B,198,eixo_monumental_104_B.jpg
+eixo_monumental,105,-15.795523,-47.873888,18,2024-06,© 2026 Google,False,5qErqNeoPIJkCHJu8CwYdg,A,18,eixo_monumental_105_A.jpg
+eixo_monumental,105,-15.795523,-47.873888,18,2024-06,© 2026 Google,False,5qErqNeoPIJkCHJu8CwYdg,B,198,eixo_monumental_105_B.jpg
+eixo_monumental,106,-15.79539,-47.87453,18,2025-01,© 2026 Google,False,XgkNOJi6lSeMFbS34UPU-Q,A,18,eixo_monumental_106_A.jpg
+eixo_monumental,106,-15.79539,-47.87453,18,2025-01,© 2026 Google,False,XgkNOJi6lSeMFbS34UPU-Q,B,198,eixo_monumental_106_B.jpg
+eixo_monumental,107,-15.795473,-47.874597,18,2021-07,© 2026 Google,False,VhUjbkqy5TC9VAJhC5mXwQ,A,18,eixo_monumental_107_A.jpg
+eixo_monumental,107,-15.795473,-47.874597,18,2021-07,© 2026 Google,False,VhUjbkqy5TC9VAJhC5mXwQ,B,198,eixo_monumental_107_B.jpg
+eixo_monumental,108,-15.79539,-47.874943,17,2025-01,© 2026 Google,False,M_c3P80V4uqGAkgewiqSAA,A,17,eixo_monumental_108_A.jpg
+eixo_monumental,108,-15.79539,-47.874943,17,2025-01,© 2026 Google,False,M_c3P80V4uqGAkgewiqSAA,B,197,eixo_monumental_108_B.jpg
+eixo_monumental,109,-15.794965,-47.875463,17,2025-01,© 2026 Google,False,ydkYTGwrFykQ-pzmCsiVSQ,A,17,eixo_monumental_109_A.jpg
+eixo_monumental,109,-15.794965,-47.875463,17,2025-01,© 2026 Google,False,ydkYTGwrFykQ-pzmCsiVSQ,B,197,eixo_monumental_109_B.jpg
+eixo_monumental,110,-15.794971,-47.875977,17,2024-10,© 2026 Google,False,RqoLc-xg2dZQf3u6UfL7iw,A,17,eixo_monumental_110_A.jpg
+eixo_monumental,110,-15.794971,-47.875977,17,2024-10,© 2026 Google,False,RqoLc-xg2dZQf3u6UfL7iw,B,197,eixo_monumental_110_B.jpg
+eixo_monumental,111,-15.794811,-47.876558,17,2026-07,© 2026 Google,False,TrenP8yX7d_YPmwdva_AVw,A,17,eixo_monumental_111_A.jpg
+eixo_monumental,111,-15.794811,-47.876558,17,2026-07,© 2026 Google,False,TrenP8yX7d_YPmwdva_AVw,B,197,eixo_monumental_111_B.jpg
+eixo_monumental,112,-15.794812,-47.876863,17,2026-07,© 2026 Google,False,qHCa2uw1DhrWh1ds5dXtOg,A,17,eixo_monumental_112_A.jpg
+eixo_monumental,112,-15.794812,-47.876863,17,2026-07,© 2026 Google,False,qHCa2uw1DhrWh1ds5dXtOg,B,197,eixo_monumental_112_B.jpg
+eixo_monumental,113,-15.794619,-47.876988,17,2026-07,© 2026 Google,False,JOPQsIzGcVD3LIZAKICyqg,A,17,eixo_monumental_113_A.jpg
+eixo_monumental,113,-15.794619,-47.876988,17,2026-07,© 2026 Google,False,JOPQsIzGcVD3LIZAKICyqg,B,197,eixo_monumental_113_B.jpg
+eixo_monumental,114,-15.79441,-47.87733,17,2026-07,© 2026 Google,False,6vkFgCSucW2HEI-tKkiGKA,A,17,eixo_monumental_114_A.jpg
+eixo_monumental,114,-15.79441,-47.87733,17,2026-07,© 2026 Google,False,6vkFgCSucW2HEI-tKkiGKA,B,197,eixo_monumental_114_B.jpg
+eixo_monumental,115,-15.794358,-47.878033,18,2026-07,© 2026 Google,False,ZEOCpAQr-12dRDyG6eSh7w,A,18,eixo_monumental_115_A.jpg
+eixo_monumental,115,-15.794358,-47.878033,18,2026-07,© 2026 Google,False,ZEOCpAQr-12dRDyG6eSh7w,B,198,eixo_monumental_115_B.jpg
+eixo_monumental,116,-15.794208,-47.878199,18,2026-07,© 2026 Google,False,4bJow8O0dEbSH9tMdXhUgg,A,18,eixo_monumental_116_A.jpg
+eixo_monumental,116,-15.794208,-47.878199,18,2026-07,© 2026 Google,False,4bJow8O0dEbSH9tMdXhUgg,B,198,eixo_monumental_116_B.jpg
+eixo_monumental,117,-15.794051,-47.878894,18,2026-07,© 2026 Google,False,SlH7Ki3471WlZnOsmQebJQ,A,18,eixo_monumental_117_A.jpg
+eixo_monumental,117,-15.794051,-47.878894,18,2026-07,© 2026 Google,False,SlH7Ki3471WlZnOsmQebJQ,B,198,eixo_monumental_117_B.jpg
+eixo_monumental,118,-15.794051,-47.878971,18,2026-07,© 2026 Google,False,dmXUjk_cJ1lv3LjEFvMt3w,A,18,eixo_monumental_118_A.jpg
+eixo_monumental,118,-15.794051,-47.878971,18,2026-07,© 2026 Google,False,dmXUjk_cJ1lv3LjEFvMt3w,B,198,eixo_monumental_118_B.jpg
+eixo_monumental,119,-15.79394,-47.879531,18,2026-07,© 2026 Google,False,CVyHxu-chfFDMGWA4sa0NQ,A,18,eixo_monumental_119_A.jpg
+eixo_monumental,119,-15.79394,-47.879531,18,2026-07,© 2026 Google,False,CVyHxu-chfFDMGWA4sa0NQ,B,198,eixo_monumental_119_B.jpg
+eixo_monumental,120,-15.793748,-47.879718,18,2026-07,© 2026 Google,False,gKBttDAl8ghSgEHEI5k2eQ,A,18,eixo_monumental_120_A.jpg
+eixo_monumental,120,-15.793748,-47.879718,18,2026-07,© 2026 Google,False,gKBttDAl8ghSgEHEI5k2eQ,B,198,eixo_monumental_120_B.jpg
+eixo_monumental,121,-15.793648,-47.880206,18,2026-07,© 2026 Google,False,QWWyWq8wwTn3OjbT5NMaMw,A,18,eixo_monumental_121_A.jpg
+eixo_monumental,121,-15.793648,-47.880206,18,2026-07,© 2026 Google,False,QWWyWq8wwTn3OjbT5NMaMw,B,198,eixo_monumental_121_B.jpg
+eixo_monumental,122,-15.793391,-47.880781,19,2026-07,© 2026 Google,False,F4OQC80Ktb2FD-lZGFkRrA,A,19,eixo_monumental_122_A.jpg
+eixo_monumental,122,-15.793391,-47.880781,19,2026-07,© 2026 Google,False,F4OQC80Ktb2FD-lZGFkRrA,B,199,eixo_monumental_122_B.jpg
+eixo_monumental,123,-15.793122,-47.88129,19,2026-07,© 2026 Google,False,rm5Nu0S84dCVSJtDTBVHYw,A,19,eixo_monumental_123_A.jpg
+eixo_monumental,123,-15.793122,-47.88129,19,2026-07,© 2026 Google,False,rm5Nu0S84dCVSJtDTBVHYw,B,199,eixo_monumental_123_B.jpg
+eixo_monumental,124,-15.792976,-47.881646,19,2024-06,© 2026 Google,False,2x5zIBXxwflK8w0n92I7Cg,A,19,eixo_monumental_124_A.jpg
+eixo_monumental,124,-15.792976,-47.881646,19,2024-06,© 2026 Google,False,2x5zIBXxwflK8w0n92I7Cg,B,199,eixo_monumental_124_B.jpg
+eixo_monumental,126,-15.792867,-47.882118,19,2026-08,© 2026 Google,False,PMSWCeW6h7S8fA_TgWR-tA,A,19,eixo_monumental_126_A.jpg
+eixo_monumental,126,-15.792867,-47.882118,19,2026-08,© 2026 Google,False,PMSWCeW6h7S8fA_TgWR-tA,B,199,eixo_monumental_126_B.jpg
+eixo_monumental,127,-15.792661,-47.882665,20,2024-05,© 2026 Google,False,8wvsCJxx92D0bgq7cHdUPQ,A,20,eixo_monumental_127_A.jpg
+eixo_monumental,127,-15.792661,-47.882665,20,2024-05,© 2026 Google,False,8wvsCJxx92D0bgq7cHdUPQ,B,200,eixo_monumental_127_B.jpg
+eixo_monumental,128,-15.792703,-47.88302,20,2024-05,© 2026 Google,False,7lCsdF4zClENFk6MI4GPWw,A,20,eixo_monumental_128_A.jpg
+eixo_monumental,128,-15.792703,-47.88302,20,2024-05,© 2026 Google,False,7lCsdF4zClENFk6MI4GPWw,B,200,eixo_monumental_128_B.jpg
+eixo_monumental,129,-15.792537,-47.883695,20,2021-08,© 2026 Google,False,ueD3a-PWofzLm1tKjmAXaQ,A,20,eixo_monumental_129_A.jpg
+eixo_monumental,129,-15.792537,-47.883695,20,2021-08,© 2026 Google,False,ueD3a-PWofzLm1tKjmAXaQ,B,200,eixo_monumental_129_B.jpg
+eixo_monumental,130,-15.792325,-47.884005,20,2026-07,© 2026 Google,False,Ud5F02i4wMf97UklCRv71Q,A,20,eixo_monumental_130_A.jpg
+eixo_monumental,130,-15.792325,-47.884005,20,2026-07,© 2026 Google,False,Ud5F02i4wMf97UklCRv71Q,B,200,eixo_monumental_130_B.jpg
+eixo_monumental,131,-15.792036,-47.884092,20,2026-07,© 2026 Google,False,FECr53_CLhOa1BUKqHAVyg,A,20,eixo_monumental_131_A.jpg
+eixo_monumental,131,-15.792036,-47.884092,20,2026-07,© 2026 Google,False,FECr53_CLhOa1BUKqHAVyg,B,200,eixo_monumental_131_B.jpg
+eixo_monumental,132,-15.791819,-47.884634,20,2024-05,© 2026 Google,False,WUmG2JHtrMv2RoLUzSI9cA,A,20,eixo_monumental_132_A.jpg
+eixo_monumental,132,-15.791819,-47.884634,20,2024-05,© 2026 Google,False,WUmG2JHtrMv2RoLUzSI9cA,B,200,eixo_monumental_132_B.jpg
+eixo_monumental,133,-15.791861,-47.885359,20,2024-05,© 2026 Google,False,XZepit6tbXYuXMFOsNXGiQ,A,20,eixo_monumental_133_A.jpg
+eixo_monumental,133,-15.791861,-47.885359,20,2024-05,© 2026 Google,False,XZepit6tbXYuXMFOsNXGiQ,B,200,eixo_monumental_133_B.jpg
+eixo_monumental,134,-15.791642,-47.885608,20,2026-07,© 2026 Google,False,rhHlF5DDRH7gJzmvvq2pmA,A,20,eixo_monumental_134_A.jpg
+eixo_monumental,134,-15.791642,-47.885608,20,2026-07,© 2026 Google,False,rhHlF5DDRH7gJzmvvq2pmA,B,200,eixo_monumental_134_B.jpg
+eixo_monumental,135,-15.791559,-47.886091,20,2026-07,© 2026 Google,False,ejq_d2FIhvvXy9HjHCbcYA,A,20,eixo_monumental_135_A.jpg
+eixo_monumental,135,-15.791559,-47.886091,20,2026-07,© 2026 Google,False,ejq_d2FIhvvXy9HjHCbcYA,B,200,eixo_monumental_135_B.jpg
+eixo_monumental,136,-15.79136,-47.886526,20,2026-07,© 2026 Google,False,UdOdLZf78ZttrLwErcvMqw,A,20,eixo_monumental_136_A.jpg
+eixo_monumental,136,-15.79136,-47.886526,20,2026-07,© 2026 Google,False,UdOdLZf78ZttrLwErcvMqw,B,200,eixo_monumental_136_B.jpg
+eixo_monumental,137,-15.791303,-47.886637,20,2026-07,© 2026 Google,False,9Ct8zm0oaUG82FDrzOOXRw,A,20,eixo_monumental_137_A.jpg
+eixo_monumental,137,-15.791303,-47.886637,20,2026-07,© 2026 Google,False,9Ct8zm0oaUG82FDrzOOXRw,B,200,eixo_monumental_137_B.jpg
+eixo_monumental,138,-15.791083,-47.887232,20,2026-07,© 2026 Google,False,DFzsnxhr9FE5LAslbKzi0A,A,20,eixo_monumental_138_A.jpg
+eixo_monumental,138,-15.791083,-47.887232,20,2026-07,© 2026 Google,False,DFzsnxhr9FE5LAslbKzi0A,B,200,eixo_monumental_138_B.jpg
+eixo_monumental,139,-15.790835,-47.887368,20,2026-06,© 2026 Google,False,r1rITWIFLUCXax5viBkwzg,A,20,eixo_monumental_139_A.jpg
+eixo_monumental,139,-15.790835,-47.887368,20,2026-06,© 2026 Google,False,r1rITWIFLUCXax5viBkwzg,B,200,eixo_monumental_139_B.jpg
+eixo_monumental,140,-15.790794,-47.88802,21,2026-07,© 2026 Google,False,k9257lCtGPVqyb1dZaxdPw,A,21,eixo_monumental_140_A.jpg
+eixo_monumental,140,-15.790794,-47.88802,21,2026-07,© 2026 Google,False,k9257lCtGPVqyb1dZaxdPw,B,201,eixo_monumental_140_B.jpg
+eixo_monumental,141,-15.790524,-47.888301,21,2020-03,© 2026 Google,False,Gu4WvauXfMze48wZAhTLGw,A,21,eixo_monumental_141_A.jpg
+eixo_monumental,141,-15.790524,-47.888301,21,2020-03,© 2026 Google,False,Gu4WvauXfMze48wZAhTLGw,B,201,eixo_monumental_141_B.jpg
+eixo_monumental,142,-15.790341,-47.888699,21,2023-06,© 2026 Google,False,hmQi1aJ4APW8g0Ne-ODbZA,A,21,eixo_monumental_142_A.jpg
+eixo_monumental,142,-15.790341,-47.888699,21,2023-06,© 2026 Google,False,hmQi1aJ4APW8g0Ne-ODbZA,B,201,eixo_monumental_142_B.jpg
+eixo_monumental,143,-15.790643,-47.888528,21,2026-06,© 2026 Google,False,nsl79hcfw2qeMLVfsYQKXQ,A,21,eixo_monumental_143_A.jpg
+eixo_monumental,143,-15.790643,-47.888528,21,2026-06,© 2026 Google,False,nsl79hcfw2qeMLVfsYQKXQ,B,201,eixo_monumental_143_B.jpg
+eixo_monumental,144,-15.790268,-47.889024,21,2026-07,© 2026 Google,False,6nwQDIzoUK7Aj5thDCRA3Q,A,21,eixo_monumental_144_A.jpg
+eixo_monumental,144,-15.790268,-47.889024,21,2026-07,© 2026 Google,False,6nwQDIzoUK7Aj5thDCRA3Q,B,201,eixo_monumental_144_B.jpg
+eixo_monumental,145,-15.78987,-47.890485,20,2026-08,© 2026 Google,False,SdgW8W0Krr_ixoVsTV3dWQ,A,20,eixo_monumental_145_A.jpg
+eixo_monumental,145,-15.78987,-47.890485,20,2026-08,© 2026 Google,False,SdgW8W0Krr_ixoVsTV3dWQ,B,200,eixo_monumental_145_B.jpg
+eixo_monumental,146,-15.789851,-47.890444,20,2026-06,© 2026 Google,False,lvRv6pV4iLQaWzgf5m1Dhw,A,20,eixo_monumental_146_A.jpg
+eixo_monumental,146,-15.789851,-47.890444,20,2026-06,© 2026 Google,False,lvRv6pV4iLQaWzgf5m1Dhw,B,200,eixo_monumental_146_B.jpg
+eixo_monumental,147,-15.78989,-47.890613,20,2026-06,© 2026 Google,False,Pjljin8vXlUeWl7fepcqxA,A,20,eixo_monumental_147_A.jpg
+eixo_monumental,147,-15.78989,-47.890613,20,2026-06,© 2026 Google,False,Pjljin8vXlUeWl7fepcqxA,B,200,eixo_monumental_147_B.jpg
+eixo_monumental,148,-15.789718,-47.891005,20,2026-06,© 2026 Google,False,2UqVRMaloCRGN2v204szwA,A,20,eixo_monumental_148_A.jpg
+eixo_monumental,148,-15.789718,-47.891005,20,2026-06,© 2026 Google,False,2UqVRMaloCRGN2v204szwA,B,200,eixo_monumental_148_B.jpg
+eixo_monumental,149,-15.78941,-47.891811,20,2026-06,© 2026 Google,False,itx4Ef7lw8EfT7kWmBeo6g,A,20,eixo_monumental_149_A.jpg
+eixo_monumental,149,-15.78941,-47.891811,20,2026-06,© 2026 Google,False,itx4Ef7lw8EfT7kWmBeo6g,B,200,eixo_monumental_149_B.jpg
+eixo_monumental,150,-15.789265,-47.891998,20,2026-06,© 2026 Google,False,nhztt9PtNymG7J0r9SN1Kg,A,20,eixo_monumental_150_A.jpg
+eixo_monumental,150,-15.789265,-47.891998,20,2026-06,© 2026 Google,False,nhztt9PtNymG7J0r9SN1Kg,B,200,eixo_monumental_150_B.jpg

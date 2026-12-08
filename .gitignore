@@ -1,0 +1,9 @@
+.env
+*.env
+venv/
+__pycache__/
+node_modules/
+build/
+outputs/amostragem_piloto/imagens/
+plataforma/front_end/public/imagens/
+models/

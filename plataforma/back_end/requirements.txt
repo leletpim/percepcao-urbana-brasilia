@@ -1,0 +1,9 @@
+Flask==1.1.2
+# Flask 1.1.2 quebra com as versões novas destas; fixadas nas que já funcionam no venv local.
+Werkzeug==1.0.1
+Jinja2==2.11.3
+itsdangerous==2.0.1
+MarkupSafe==2.0.1
+psycopg2-binary < 3.0.0
+flask_cors
+gunicorn

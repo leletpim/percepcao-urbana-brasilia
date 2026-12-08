@@ -1,0 +1,133 @@
+.App {
+  max-width: 1100px;
+  padding: 24px 16px 48px;
+}
+
+.titulo {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+.bloco {
+  text-align: left;
+}
+
+.apresentacao {
+  white-space: pre-line;
+}
+
+.tcle {
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 12px;
+  margin: 16px 0;
+  white-space: pre-line;
+}
+
+.pergunta {
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.dica {
+  text-align: center;
+  color: #666;
+}
+
+/* As duas imagens lado a lado; empilhadas no celular. */
+.par {
+  display: flex;
+  gap: 12px;
+}
+
+.imagem {
+  flex: 1;
+  padding: 0;
+  border: 3px solid transparent;
+  background: none;
+  cursor: pointer;
+}
+
+.imagem:hover,
+.imagem:focus {
+  border-color: #0d6efd;
+}
+
+.imagem img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.opcoes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .par {
+    flex-direction: column;
+  }
+}
+
+/* Tela de votação: ocupa a altura da janela, sem rolagem. */
+.tela-cheia {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 12px;
+  /* Espaço para o selo fixo do Netlify não cobrir os botões. */
+  padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  overflow: hidden;
+}
+
+.tela-cheia .titulo {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.tela-cheia .bloco {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tela-cheia .pergunta {
+  margin-bottom: 4px;
+}
+
+.tela-cheia .dica {
+  margin-bottom: 8px;
+}
+
+.tela-cheia .par {
+  flex: 1;
+  min-height: 0;
+}
+
+.tela-cheia .imagem {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tela-cheia .imagem img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.tela-cheia .opcoes {
+  flex-shrink: 0;
+  margin-top: 8px;
+}
